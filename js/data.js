@@ -99,7 +99,7 @@ window.HYPERDOC_DATA = {
   ------------------------------------------------------------------------ */
   introVideo: {
     provider: "google-drive",//"auto", // "auto" | "youtube" | "vimeo" | "google-drive" | "file"
-    url: "",          // e.g. "https://www.youtube.com/watch?v=XXXXXXXXXXX"
+    url: "",          
     title: "Hyperdoc Overview",
     label: "Hyperdoc / Intro",
     duration: "01:00",
@@ -498,149 +498,28 @@ window.HYPERDOC_DATA = {
 
     /* ======================= 08 · VIDEO RESUME ======================= */
     videoResume: {
-      template: "video-checklist",
+      template: "video-only",
       kicker: "Hyperdoc / Case 08 — Video",
-      badge: "Video Resume",
       title: "Video Resume",
-      deck: "One minute to introduce the person behind the CV. Warm, clear and easy to remember — here is the exact checklist I use.",
-      duration: "60 seconds max",
-      videoLabel: "Video Resume — 60-second introduction",
       video: {
         provider: "auto",
-        url: "",
-        title: "60-Second Video Resume",
-        label: "Video Resume / 01:00 max",
-        duration: "01:00",
-        watermark: "60″",
-        placeholderKicker: "Video slot ready",
-        placeholderTitle: "Your 60-second video resume goes here.",
-        placeholderText: "Paste a YouTube, Vimeo, Google Drive or MP4 link into js/data.js. Keep the final cut under one minute.",
-        placeholderMeta: "YouTube · Vimeo · Drive · MP4",
-        placeholderFile: "js/data.js"
-      },
-      checklistTitle: "The 60-second checklist",
-      checklistMeta: "7 beats · in this order",
-      checklist: [
-        {
-          title: "Greeting & Smile",
-          text: "Open with warmth and energy. Say your name clearly, smile before you speak and look straight into the lens."
-        },
-        {
-          title: "Brief Intro",
-          text: "Who you are, what you study and the one thread that connects your work: building reliable software with practical AI."
-        },
-        {
-          title: "Target Position",
-          text: "Name the role you want. For me: a six-month PFE internship in backend or AI engineering, starting February 2027."
-        },
-        {
-          title: "Past Experience",
-          text: "Choose two internships and one concrete result each — the RAG support agent at SmartSource and the PDF automation tool at MAROC-MODIS."
-        },
-        {
-          title: "Top 3 Hard Skills",
-          text: "Pick only what the role needs. Python, FastAPI and Spring Boot — backed by projects, not adjectives."
-        },
-        {
-          title: "Top 3 Soft Skills",
-          text: "Show, don’t just tell: curiosity, teamwork and clear communication. Let your tone and structure prove them."
-        },
-        {
-          title: "Strong Closing",
-          text: "Summarise your value in one line, thank the viewer and invite the next step: “Let’s build something reliable together.”"
-        }
-      ],
-      tip: "Record three takes, keep the one where you sound most like yourself, and watch it once with the sound off — your energy should still read clearly."
+        url: "https://drive.google.com/file/d/1WBgMMHog2Re4w6CSycccZWWbPyTY0g8q/view?usp=sharing",
+        localSrc: "assets/videos/video-resume.mp4",
+        placeholderText: "Video Placeholder — Add assets/videos/video-resume.mp4 or embed URL in js/data.js"
+      }
     },
 
     /* ========================= 09 · PITCHING ========================= */
     pitching: {
-      template: "video-pitch",
+      template: "video-only",
       kicker: "Hyperdoc / Case 09 — Video",
-      badge: "Pitch Framework",
-      title: "Pitching",
-      deck: "From first sentence to final ask — a 1.5 to 3 minute pitch that moves people from polite interest to a clear next step.",
-      duration: "1.5–3 minutes",
-      videoLabel: "Pitching — 1.5 to 3 minute pitch",
+      title: "Pitching Video",
       video: {
         provider: "auto",
-        url: "",
-        title: "The 3-Minute Pitch",
-        label: "Pitching / 01:30–03:00",
-        duration: "02:30",
-        watermark: "2:30",
-        placeholderKicker: "Video slot ready",
-        placeholderTitle: "Your pitch video goes here.",
-        placeholderText: "Paste a YouTube, Vimeo, Google Drive or MP4 link into js/data.js. Aim for 1.5 to 3 minutes — no longer.",
-        placeholderMeta: "YouTube · Vimeo · Drive · MP4",
-        placeholderFile: "js/data.js"
-      },
-      breakdownTitle: "The pitch, beat by beat",
-      breakdownMeta: "Problem → Solution → Benefit/Impact → Proof → Ask",
-      timingTitle: "Suggested 2:30 timing",
-      timingNote: "Flexible within 1.5–3 minutes",
-      steps: [
-        {
-          title: "Problem",
-          time: "0:00–0:25",
-          share: 17,
-          icon: "problem",
-          tag: "Hook",
-          text: "Name a real, specific pain your audience recognises. One story or one number is enough — skip the long setup.",
-          cue: "Make them nod."
-        },
-        {
-          title: "Solution",
-          time: "0:25–0:55",
-          share: 20,
-          icon: "solution",
-          tag: "Bridge",
-          text: "Show your project as the bridge. Explain what it does in plain language before you mention the tech stack.",
-          cue: "Keep it concrete."
-        },
-        {
-          title: "Benefit / Impact",
-          time: "0:55–1:25",
-          share: 20,
-          icon: "impact",
-          tag: "Outcome",
-          text: "Translate features into outcomes: time saved, errors reduced, decisions made faster. Say who benefits and by how much.",
-          cue: "Answer “so what?”"
-        },
-        {
-          title: "Proof",
-          time: "1:25–2:05",
-          share: 28,
-          icon: "proof",
-          tag: "Trust",
-          text: "Earn belief with a demo, a milestone or a result — like WeldTracker AI’s first prize or a working prototype.",
-          cue: "Show, don’t claim."
-        },
-        {
-          title: "Ask",
-          time: "2:05–2:30",
-          share: 15,
-          icon: "ask",
-          tag: "Next step",
-          text: "Make the next step unmistakable and easy: a PFE interview, a pilot, a follow-up meeting. Say exactly what you want.",
-          cue: "Land the ask."
-        }
-      ],
-      cues: [
-        {
-          title: "Open with tension",
-          text: "A specific problem earns attention faster than a list of skills."
-        },
-        {
-          title: "One idea per beat",
-          text: "If a sentence does not move the story forward, cut it."
-        },
-        {
-          title: "Land the ask",
-          text: "End on a clear invitation — then stop talking."
-        }
-      ],
-      tip: "Time yourself out loud. If the pitch runs past three minutes, cut adjectives and background before you cut proof."
+        url: "https://drive.google.com/file/d/1lvaTj5b2oWq1iI95O0Bq24RaL3Aw0V8H/view?usp=sharing",
+        localSrc: "assets/videos/pitching.mp4",
+        placeholderText: "Video Placeholder — Add assets/videos/pitching.mp4 or embed URL in js/data.js"
+      }
     }
   },
 

@@ -163,7 +163,7 @@
     if (introFrame) {
       introFrame.innerHTML = renderVideoPlayer(data.introVideo || {}, {
         variant: 'intro',
-        title: (data.introVideo && data.introVideo.title) || '1-Minute Hyperdoc Overview'
+        title: (data.introVideo && data.introVideo.title) || 'Hyperdoc Overview'
       });
     }
 
@@ -734,10 +734,75 @@
       </article>`;
   }
 
+  function renderVideoOnly(modalData) {
+    const video = modalData.video || {};
+    const hasUrl = typeof video.url === 'string' && video.url.trim() !== '';
+    const localSrc = typeof video.localSrc === 'string' ? video.localSrc.trim() : '';
+    const source = hasUrl ? resolveVideoSource(video) : null;
+    const title = modalData.title || 'Video';
+    const placeholderText = video.placeholderText
+      || `Video Placeholder — Add ${localSrc || 'your video file'} or embed URL in js/data.js`;
+
+    const placeholder = `
+      <div class="video-only__placeholder" role="img" aria-label="${escapeHtml(placeholderText)}">
+        <span class="video-only__play" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false"><path d="M8.2 5.2v13.6L19 12 8.2 5.2Z" fill="currentColor"/></svg>
+        </span>
+        <p class="video-only__placeholder-text">${escapeHtml(placeholderText)}</p>
+      </div>`;
+
+    if (source && source.kind === 'iframe') {
+      return `
+        <div class="video-only">
+          <div class="video-only__frame">
+            <iframe
+              src="${escapeHtml(source.src)}"
+              title="${escapeHtml(title)}"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+        </div>`;
+    }
+
+    if (source && source.kind === 'video') {
+      return `
+        <div class="video-only">
+          <div class="video-only__frame is-ready">
+            <video class="video-only__player" controls playsinline preload="metadata" src="${escapeHtml(source.src)}" aria-label="${escapeHtml(title)}">
+              Your browser does not support embedded video.
+            </video>
+          </div>
+        </div>`;
+    }
+
+    if (localSrc) {
+      return `
+        <div class="video-only">
+          <div class="video-only__frame">
+            <video class="video-only__player" controls playsinline preload="metadata" hidden src="${escapeHtml(localSrc)}" aria-label="${escapeHtml(title)}">
+              Your browser does not support embedded video.
+            </video>
+            ${placeholder}
+          </div>
+        </div>`;
+    }
+
+    return `
+      <div class="video-only">
+        <div class="video-only__frame">
+          ${placeholder}
+        </div>
+      </div>`;
+  }
+
   function renderModalContent(modalData) {
     switch (modalData.template) {
       case 'article':
         return renderArticle(modalData);
+      case 'video-only':
+        return renderVideoOnly(modalData);
       case 'video-checklist':
         return renderVideoChecklist(modalData);
       case 'video-pitch':
@@ -809,6 +874,35 @@
   }
 
   /**
+   * Shows the local video-only file when it exists; otherwise keeps the
+   * dashed placeholder visible inside the 16:9 frame.
+   */
+  function setupVideoOnlyModal() {
+    if (!modalContent) return;
+
+    $$('.video-only__player', modalContent).forEach((video) => {
+      const frame = video.closest('.video-only__frame');
+      if (!frame) return;
+
+      const reveal = () => {
+        video.hidden = false;
+        frame.classList.add('is-ready');
+      };
+      const fallback = () => {
+        video.hidden = true;
+        frame.classList.remove('is-ready');
+      };
+
+      video.addEventListener('loadedmetadata', reveal);
+      video.addEventListener('loadeddata', reveal);
+      video.addEventListener('error', fallback);
+
+      if (video.error) fallback();
+      else if (video.readyState >= 1) reveal();
+    });
+  }
+
+  /**
    * Stops every video/audio source inside the modal BEFORE it is removed.
    * This is what guarantees no sound keeps playing after close.
    */
@@ -817,6 +911,7 @@
 
     $$('video, audio', modalContent).forEach((media) => {
       try { media.pause(); } catch (error) { /* noop */ }
+      try { media.currentTime = 0; } catch (error) { /* noop */ }
       media.removeAttribute('src');
       $$('source', media).forEach((source) => source.remove());
       try { media.load(); } catch (error) { /* noop */ }
@@ -837,12 +932,23 @@
     lastFocusedElement = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     activeModalId = id;
 
+    const isVideoOnly = modalData.template === 'video-only';
     modalDialog.classList.toggle('modal__dialog--article', modalData.template === 'article');
-    modalDialog.classList.toggle('modal__dialog--video', modalData.template !== 'article');
-    if (modalKicker) modalKicker.textContent = modalData.kicker || 'Hyperdoc';
+    modalDialog.classList.toggle('modal__dialog--video', !isVideoOnly && modalData.template !== 'article');
+    modalDialog.classList.toggle('modal__dialog--video-only', isVideoOnly);
+    if (modalKicker) {
+      if (isVideoOnly) {
+        modalKicker.classList.add('modal__kicker--video');
+        modalKicker.innerHTML = `<span class="video-modal__pill">${escapeHtml(modalData.duration || '')}</span><span class="video-modal__title" id="modal-title">${escapeHtml(modalData.title || '')}</span>`;
+      } else {
+        modalKicker.classList.remove('modal__kicker--video');
+        modalKicker.textContent = modalData.kicker || 'Hyperdoc';
+      }
+    }
 
     modalContent.innerHTML = renderModalContent(modalData);
     setupGeiwVideo();
+    setupVideoOnlyModal();
     modal.hidden = false;
     if (modalScroll) modalScroll.scrollTop = 0;
 
@@ -880,7 +986,11 @@
     const finishClose = () => {
       modal.hidden = true;
       modalContent.innerHTML = '';
-      modalDialog.classList.remove('modal__dialog--article', 'modal__dialog--video');
+      modalDialog.classList.remove('modal__dialog--article', 'modal__dialog--video', 'modal__dialog--video-only');
+      if (modalKicker) {
+        modalKicker.classList.remove('modal__kicker--video');
+        modalKicker.textContent = 'Hyperdoc';
+      }
     };
 
     window.clearTimeout(closeTimer);

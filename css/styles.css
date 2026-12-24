@@ -1923,6 +1923,147 @@ button {
   width: min(100%, 960px);
 }
 
+.modal__dialog--video-only {
+  width: min(100%, 860px);
+}
+
+.modal__dialog--video-only .modal__topbar {
+  height: 56px;
+  padding: 0 12px 0 18px;
+}
+
+.modal__dialog--video-only .modal__content {
+  min-height: 0;
+}
+
+.modal__kicker.modal__kicker--video {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow: hidden;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: normal;
+}
+
+.modal__kicker.modal__kicker--video::before {
+  display: none;
+}
+
+.video-modal__pill {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 3px 9px;
+  background: var(--yellow);
+  color: var(--black);
+  font-family: var(--font-display);
+  font-size: 0.63rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.video-modal__title {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: clamp(0.98rem, 2vw, 1.15rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.video-only {
+  padding: clamp(12px, 2vw, 18px);
+  background: var(--black);
+}
+
+.video-only__frame {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 2px dashed rgba(250, 204, 21, 0.78);
+  background: var(--black);
+}
+
+.video-only__frame.is-ready {
+  border-style: solid;
+  border-color: var(--yellow);
+}
+
+.video-only__frame iframe,
+.video-only__player {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: var(--black);
+}
+
+.video-only__player {
+  object-fit: contain;
+}
+
+.video-only__placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: clamp(18px, 4vw, 40px);
+  text-align: center;
+  background-color: var(--black);
+  background-image:
+    radial-gradient(circle at 78% 22%, rgba(250, 204, 21, 0.14), transparent 44%),
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: auto, 44px 44px, 44px 44px;
+}
+
+.video-only__frame.is-ready .video-only__placeholder {
+  display: none;
+}
+
+.video-only__play {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: clamp(48px, 6vw, 68px);
+  height: clamp(48px, 6vw, 68px);
+  border: 2px solid var(--black);
+  border-radius: 50%;
+  background: var(--yellow);
+  color: var(--black);
+  box-shadow: 0 0 0 6px rgba(250, 204, 21, 0.12), 5px 5px 0 var(--white);
+}
+
+.video-only__play svg {
+  width: 38%;
+  height: 38%;
+  margin-left: 3px;
+}
+
+.video-only__placeholder-text {
+  max-width: 48ch;
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: clamp(0.9rem, 1.9vw, 1.2rem);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
 .modal__topbar {
   flex: none;
   display: flex;
@@ -2027,7 +2168,9 @@ button {
 
 /* Hide media instantly while the modal fades out (media is stopped in JS). */
 .modal:not(.is-open) .video-player iframe,
-.modal:not(.is-open) .video-player video {
+.modal:not(.is-open) .video-player video,
+.modal:not(.is-open) .video-only__frame iframe,
+.modal:not(.is-open) .video-only__frame video {
   visibility: hidden;
 }
 
