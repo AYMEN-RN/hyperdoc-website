@@ -1,0 +1,13 @@
+# Operating system and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.log
+
+# Local tooling (not required to run the static site)
+node_modules/
+.playwright-mcp/
+
+README.md

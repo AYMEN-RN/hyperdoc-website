@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cover Letter — Aymen Riani</title>
+  <style>
+    :root { --ink: #0A0A0C; --yellow: #FACC15; --muted: #52525B; --line: #D4D4D8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #0A0A0C; color: var(--ink); font-family: "Segoe UI", Arial, Helvetica, sans-serif; -webkit-font-smoothing: antialiased; }
+    .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 14px 22px; background: #141418; color: #E4E4E7; border-bottom: 2px solid var(--yellow); font-size: 13px; }
+    .toolbar strong { color: #FFFFFF; letter-spacing: .04em; }
+    .toolbar button { padding: 9px 16px; border: 2px solid var(--yellow); background: var(--yellow); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
+    .toolbar button:hover { background: #FFD400; }
+    .sheet { width: 210mm; min-height: 297mm; margin: 26px auto 48px; padding: 15mm 17mm 14mm; background: #FFFFFF; box-shadow: 10px 10px 0 var(--yellow); }
+    .topline { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; padding-bottom: 12px; border-bottom: 3px solid var(--ink); }
+    .name { margin: 0; font-family: "Arial Black", Arial, Helvetica, sans-serif; font-size: 31px; line-height: .95; letter-spacing: -1.2px; }
+    .role { margin: 7px 0 0; font-size: 11px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #3F3F46; }
+    .mark { flex: none; display: grid; place-items: center; width: 48px; height: 48px; background: var(--yellow); color: var(--ink); font-family: "Arial Black", Arial, sans-serif; font-size: 18px; letter-spacing: -1px; }
+    .contact { margin: 9px 0 0; font-size: 10.5px; line-height: 1.5; color: #3F3F46; }
+    .contact a { color: inherit; text-decoration: none; }
+    .meta { display: flex; justify-content: space-between; gap: 24px; margin-top: 22px; font-size: 11px; line-height: 1.55; }
+    .meta p { margin: 0; }
+    .meta .right { text-align: right; color: var(--muted); }
+    .subject { margin: 20px 0 15px; padding: 9px 12px; border-left: 5px solid var(--yellow); background: #FAFAFA; font-size: 11.5px; font-weight: 700; line-height: 1.5; }
+    .letter p { margin: 0 0 10.5px; font-size: 10.7px; line-height: 1.55; text-align: justify; }
+    .letter p.salutation { margin-bottom: 10px; }
+    .letter strong { font-weight: 700; }
+    .signoff { margin-top: 16px; }
+    .signoff p { margin: 0 0 5px; font-size: 10.7px; line-height: 1.5; }
+    .signature { margin-top: 8px; font-family: "Arial Black", Arial, sans-serif; font-size: 14px; letter-spacing: -.2px; }
+    .foot { display: flex; justify-content: space-between; gap: 18px; margin-top: 24px; padding-top: 9px; border-top: 1px solid var(--line); color: var(--muted); font-size: 9px; letter-spacing: .04em; }
+    @media screen and (max-width: 840px) { .sheet { width: calc(100% - 28px); min-height: 0; padding: 28px 24px; box-shadow: 6px 6px 0 var(--yellow); } .topline, .meta { flex-direction: column; align-items: flex-start; } .meta .right { text-align: left; } }
+    @page { size: A4; margin: 0; }
+    @media print {
+      body { background: #FFFFFF; }
+      .toolbar { display: none !important; }
+      .sheet { width: 210mm; min-height: 297mm; margin: 0; padding: 15mm 17mm 14mm; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>Cover Letter — Aymen Riani</strong> · editable HTML source</span>
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="sheet">
+    <header class="topline">
+      <div>
+        <h1 class="name">AYMEN RIANI</h1>
+        <p class="role">Final-Year Software Engineering Student · Backend &amp; AI</p>
+      </div>
+      <div class="mark" aria-hidden="true">AR</div>
+    </header>
+
+    <p class="contact">
+      Mohammedia, Morocco &nbsp;·&nbsp; +212 675 609 983 &nbsp;·&nbsp; aymenriani001@gmail.com<br>
+      github.com/AYMEN-RN &nbsp;·&nbsp; linkedin.com/in/aymen-riani
+    </p>
+
+    <div class="meta">
+      <p>
+        <strong>To:</strong> Hiring Team<br>
+        Atlas Systems<br>
+        Rabat, Morocco
+      </p>
+      <p class="right">
+        24 December 2026<br>
+        Application for PFE 2027<br>
+        Reference: ATL-PFE-2027-BEAI
+      </p>
+    </div>
+
+    <p class="subject">Subject: Application for PFE 2027 — Backend &amp; AI Engineering Intern (February 2027)</p>
+
+    <div class="letter">
+      <p class="salutation">Dear Hiring Team,</p>
+
+      <p>I am a final-year Software Engineering student at ENSETM, writing to apply for the six-month PFE internship in Backend &amp; AI Engineering at Atlas Systems, starting in February 2027. What draws me to this role is the chance to work where clean backend architecture and applied AI meet in products that people actually use.</p>
+
+      <p>During my end-of-year internship at <strong>SmartSource</strong>, I designed and built a RAG-based conversational agent to automate user support for WinHub, secured FastAPI REST endpoints with differentiated API-key access, and developed a data migration system for WinCompta. That experience taught me to move between retrieval pipelines, API design and the less glamorous work of validation and data quality. Earlier, at <strong>MAROC-MODIS</strong>, I built a Python desktop tool that automated PDF document enrichment from Excel data and reduced repetitive manual processing for the team.</p>
+
+      <p>I also enjoy building under pressure and explaining what I build. At the AI &amp; Smart Tech Hackathon, my team won <strong>first prize</strong> with WeldTracker AI, a real-time welding-monitoring dashboard combining a FastAPI backend with a Random Forest model for weld-quality prediction. In parallel, my academic project E-Bank gave me hands-on practice with Spring Boot microservices, service discovery, resilience patterns and an AI agent connected to banking services through MCP.</p>
+
+      <p>I would welcome the opportunity to bring that mix of backend rigor, curiosity about AI and clear communication to Atlas Systems for my final-year project. I am available for an interview at your convenience and would be glad to walk you through my CV and GitHub projects.</p>
+
+      <p>Thank you for your time and consideration.</p>
+    </div>
+
+    <div class="signoff">
+      <p>Sincerely,</p>
+      <p class="signature">Aymen Riani</p>
+    </div>
+
+    <footer class="foot">
+      <span>AYMEN RIANI · PFE 2027 APPLICATION</span>
+      <span>Sample cover letter — customise for each target role</span>
+    </footer>
+  </main>
+</body>
+</html>

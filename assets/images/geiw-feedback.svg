@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Mentor feedback loop</title>
+  <desc id="desc">Illustration of a mentor and a student discussing a build, show, ask, rebuild feedback loop.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141418"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#FFFFFF" fill-opacity="0.24"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="800" height="600"/></clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <g clip-path="url(#canvas)">
+    <rect x="646" y="0" width="154" height="140" fill="url(#dots)"/>
+    <rect x="0" y="460" width="150" height="140" fill="url(#dots)"/>
+
+    <!-- yellow backdrop shapes -->
+    <circle cx="400" cy="270" r="224" fill="#FACC15" fill-opacity="0.14"/>
+    <circle cx="400" cy="270" r="258" fill="none" stroke="#FACC15" stroke-opacity="0.26" stroke-width="2.5"/>
+
+    <!-- central feedback panel -->
+    <rect x="232" y="114" width="360" height="304" fill="#0A0A0C" fill-opacity="0.7"/>
+    <rect x="222" y="104" width="360" height="304" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4.5"/>
+    <rect x="222" y="104" width="360" height="8" fill="#FACC15"/>
+    <text x="250" y="150" fill="#FACC15" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="900" letter-spacing="2.4">THE FEEDBACK LOOP</text>
+    <path d="M250 162H554" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+
+    <!-- loop boxes -->
+    <rect x="250" y="182" width="118" height="54" fill="#FACC15"/>
+    <text x="309" y="216" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="900" letter-spacing="1.5">BUILD</text>
+
+    <rect x="434" y="182" width="118" height="54" fill="#FFFFFF"/>
+    <text x="493" y="216" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="900" letter-spacing="1.5">SHOW</text>
+
+    <rect x="434" y="306" width="118" height="54" fill="#141418" stroke="#FACC15" stroke-width="3.5"/>
+    <text x="493" y="340" text-anchor="middle" fill="#FACC15" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="900" letter-spacing="1.5">ASK WHY</text>
+
+    <rect x="250" y="306" width="118" height="54" fill="#141418" stroke="#FFFFFF" stroke-width="3.5"/>
+    <text x="309" y="340" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="900" letter-spacing="1.5">REBUILD</text>
+
+    <!-- loop arrows -->
+    <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M370 209H422"/>
+      <path d="M412 200L424 209L412 218"/>
+      <path d="M493 238V294"/>
+      <path d="M484 284L493 296L502 284"/>
+      <path d="M432 333H380"/>
+      <path d="M390 324L378 333L390 342"/>
+      <path d="M309 304V250"/>
+      <path d="M300 260L309 248L318 260"/>
+    </g>
+
+    <!-- small caption inside loop -->
+    <text x="402" y="270" text-anchor="middle" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">REPEAT</text>
+    <path d="M380 278H424" stroke="#FACC15" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- mentor (left) -->
+    <path d="M12 600C12 490 50 428 112 428C174 428 208 490 208 600Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M88 440L112 500L136 440Z" fill="#E4E4E7"/>
+    <path d="M176 472L226 430" fill="none" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round"/>
+    <path d="M176 472L226 430" fill="none" stroke="#0A0A0C" stroke-width="24" stroke-linecap="round"/>
+    <circle cx="230" cy="426" r="13" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M240 418L262 400" stroke="#FACC15" stroke-width="5" stroke-linecap="round"/>
+
+    <circle cx="112" cy="368" r="47" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M64 360C68 314 100 296 134 304C162 310 176 336 170 362C142 340 102 338 64 360Z" fill="#0A0A0C"/>
+    <path d="M64 360C58 380 62 400 72 414L80 364Z" fill="#0A0A0C"/>
+    <path d="M154 360C160 382 156 402 146 414L140 362Z" fill="#0A0A0C"/>
+    <circle cx="94" cy="370" r="3.3" fill="#0A0A0C"/>
+    <circle cx="128" cy="370" r="3.3" fill="#0A0A0C"/>
+    <path d="M92 392Q112 404 132 390" fill="none" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+    <g fill="none" stroke="#FACC15" stroke-width="5" stroke-linecap="round">
+      <rect x="78" y="362" width="29" height="22" rx="6"/>
+      <rect x="116" y="362" width="29" height="22" rx="6"/>
+      <path d="M107 372H116"/>
+    </g>
+    <path d="M102 331L112 344L124 332" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- student (right) -->
+    <path d="M592 600C592 494 628 432 690 432C752 432 788 494 788 600Z" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M666 438L690 496L714 438Z" fill="#0A0A0C"/>
+    <path d="M666 452V530M714 452V530" stroke="#0A0A0C" stroke-width="5" stroke-linecap="round"/>
+    <path d="M632 476L590 438" fill="none" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round"/>
+    <path d="M632 476L590 438" fill="none" stroke="#E4E4E7" stroke-width="24" stroke-linecap="round"/>
+    <path d="M632 476L590 438" fill="none" stroke="#0A0A0C" stroke-width="24" stroke-linecap="round"/>
+    <circle cx="585" cy="434" r="13" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+
+    <circle cx="690" cy="374" r="46" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M644 368C648 322 680 304 714 314C740 320 752 344 746 370C718 348 680 346 644 368Z" fill="#0A0A0C"/>
+    <path d="M640 352C652 318 686 304 718 318L710 334C684 322 658 332 644 360Z" fill="#FACC15" stroke="#0A0A0C" stroke-width="4"/>
+    <circle cx="674" cy="376" r="3.3" fill="#0A0A0C"/>
+    <circle cx="708" cy="376" r="3.3" fill="#0A0A0C"/>
+    <path d="M672 398Q690 412 710 396" fill="none" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- notebook held by student -->
+    <rect x="724" y="520" width="64" height="84" fill="#FACC15" stroke="#0A0A0C" stroke-width="4" transform="rotate(-8 756 562)"/>
+    <path d="M730 544H776M730 560H764" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round" transform="rotate(-8 756 562)"/>
+
+    <!-- speech bubbles -->
+    <g>
+      <rect x="24" y="98" width="170" height="76" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M86 174L78 198L112 174Z" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="82" y="170" width="32" height="7" fill="#FFFFFF"/>
+      <text x="109" y="128" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="900" letter-spacing="0.8">WHY DOES IT</text>
+      <text x="109" y="150" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="900" letter-spacing="0.8">MATTER?</text>
+    </g>
+    <g>
+      <rect x="604" y="94" width="172" height="82" fill="#FACC15" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M704 176L716 198L676 176Z" fill="#FACC15" stroke="#0A0A0C" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="684" y="172" width="34" height="7" fill="#FACC15"/>
+      <text x="690" y="126" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="900" letter-spacing="0.5">GOOD QUESTION</text>
+      <text x="690" y="148" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="900" letter-spacing="0.5">— SIMPLIFY!</text>
+    </g>
+
+    <!-- sparkles -->
+    <path d="M206 246l6 15 15 6-15 6-6 15-6-15-15-6 15-6Z" fill="#FACC15"/>
+    <path d="M586 252l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z" fill="#FFFFFF"/>
+
+    <!-- labels -->
+    <rect x="24" y="22" width="244" height="34" fill="#FACC15"/>
+    <text x="40" y="45" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4">03 / FEEDBACK LOOP</text>
+    <rect x="748" y="552" width="34" height="34" fill="#FACC15"/>
+    <text x="765" y="575" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="900">03</text>
+  </g>
+</svg>

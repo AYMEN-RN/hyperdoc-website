@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Workshop kick-off</title>
+  <desc id="desc">Illustration of a facilitator presenting a whiteboard full of sticky notes to a team at the start of GEIW.</desc>
+
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141418"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1.5"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="800" height="600"/></clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <g clip-path="url(#canvas)">
+    <!-- floor -->
+    <rect x="0" y="512" width="800" height="88" fill="#0A0A0C"/>
+    <path d="M0 512H800" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3"/>
+
+    <!-- yellow halo behind facilitator -->
+    <circle cx="676" cy="318" r="150" fill="#FACC15"/>
+    <circle cx="676" cy="318" r="184" fill="none" stroke="#FACC15" stroke-opacity="0.34" stroke-width="2.5"/>
+    <path d="M736 62h32M752 46v32" stroke="#A1A1AA" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- facilitator -->
+    <path d="M608 512C608 404 628 314 676 314C724 314 744 404 744 512Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M658 320L676 404L694 320Z" fill="#E4E4E7"/>
+    <rect x="664" y="292" width="24" height="34" fill="#A1A1AA"/>
+    <path d="M630 368L558 304L568 290L648 342Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M562 294L534 268" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="557" cy="290" r="10" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="3.5"/>
+
+    <circle cx="676" cy="260" r="37" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M641 252C646 212 674 198 700 206C720 212 730 232 726 254C704 238 672 236 641 252Z" fill="#0A0A0C"/>
+    <g fill="none" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round">
+      <rect x="650" y="250" width="24" height="18" rx="5"/>
+      <rect x="680" y="250" width="24" height="18" rx="5"/>
+      <path d="M674 257H680"/>
+    </g>
+    <circle cx="662" cy="259" r="2.6" fill="#0A0A0C"/>
+    <circle cx="692" cy="259" r="2.6" fill="#0A0A0C"/>
+    <path d="M665 280Q676 288 688 280" fill="none" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M704 324C724 362 730 410 726 456" fill="none" stroke="#E4E4E7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M703 332L724 342L716 360L697 348Z" fill="#FACC15" stroke="#0A0A0C" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- whiteboard -->
+    <rect x="54" y="84" width="506" height="312" fill="#0A0A0C" fill-opacity="0.55"/>
+    <rect x="46" y="76" width="506" height="312" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="6"/>
+    <text x="74" y="116" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="900" letter-spacing="1.5">HOW MIGHT WE...?</text>
+    <rect x="74" y="127" width="92" height="5" fill="#FACC15"/>
+
+    <!-- sticky notes row 1 -->
+    <g transform="rotate(-2 128 190)">
+      <rect x="76" y="146" width="102" height="88" fill="#FACC15"/>
+      <path d="M92 170h66M92 186h50M92 202h58" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(2 252 186)">
+      <rect x="198" y="140" width="104" height="92" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="3"/>
+      <circle cx="226" cy="170" r="12" fill="none" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M216 170l7 7 13-15" fill="none" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M248 166h36M248 180h26" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(-1 372 190)">
+      <rect x="322" y="146" width="100" height="84" fill="#0A0A0C"/>
+      <path d="M338 170h68M338 186h44M338 202h56" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(3 492 188)">
+      <rect x="440" y="142" width="106" height="88" fill="#FACC15"/>
+      <text x="458" y="190" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900">?</text>
+      <path d="M486 172h42M486 186h30" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- connecting arrows -->
+    <path d="M180 206H194M316 202H318M426 202H436" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M106 238C118 262 132 268 152 250M286 238C300 270 324 272 344 240M486 234C500 262 512 272 526 258" fill="none" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 8"/>
+
+    <!-- sticky notes row 2 -->
+    <g transform="rotate(2 154 300)">
+      <rect x="98" y="254" width="112" height="86" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="3"/>
+      <rect x="112" y="268" width="30" height="22" fill="#FACC15"/>
+      <path d="M150 276h44M112 304h82M112 320h58" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(-2 290 296)">
+      <rect x="236" y="252" width="106" height="88" fill="#FACC15"/>
+      <path d="M254 280l18 18 36-40" fill="none" stroke="#0A0A0C" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M254 322h68" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(1 410 298)">
+      <rect x="358" y="252" width="104" height="88" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="3"/>
+      <path d="M388 284l22 24M410 284l-22 24" stroke="#0A0A0C" stroke-width="5" stroke-linecap="round"/>
+      <path d="M374 320h72" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(-3 500 300)">
+      <rect x="474" y="256" width="68" height="78" fill="#0A0A0C"/>
+      <path d="M486 280h44M486 296h30M486 312h38" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- marker tray -->
+    <rect x="196" y="388" width="208" height="12" fill="#0A0A0C"/>
+    <rect x="218" y="380" width="54" height="8" fill="#FACC15"/>
+    <rect x="288" y="380" width="54" height="8" fill="#FFFFFF"/>
+
+    <!-- foreground team, seen from behind -->
+    <path d="M18 600C18 552 54 526 108 526C162 526 198 552 198 600Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <circle cx="108" cy="500" r="34" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M74 492C80 458 106 446 130 452C150 458 158 476 154 496C134 480 102 478 74 492Z" fill="#0A0A0C"/>
+
+    <path d="M184 600C184 560 214 536 260 536C306 536 336 560 336 600Z" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="4"/>
+    <circle cx="260" cy="510" r="34" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M225 504C229 470 255 456 280 462C301 468 310 486 306 506C284 490 254 488 225 504Z" fill="#FACC15" stroke="#0A0A0C" stroke-width="4"/>
+
+    <path d="M334 600C334 554 368 528 420 528C472 528 506 554 506 600Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M390 600L402 556L420 572L432 600Z" fill="#FACC15"/>
+    <circle cx="420" cy="502" r="34" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M386 496C390 460 420 446 446 456C462 462 470 478 468 496C446 482 414 480 386 496Z" fill="#0A0A0C"/>
+
+    <!-- label + index -->
+    <rect x="24" y="22" width="188" height="34" fill="#FACC15"/>
+    <text x="40" y="45" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4">01 / KICK-OFF</text>
+    <rect x="748" y="552" width="34" height="34" fill="#FACC15"/>
+    <text x="765" y="575" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="900">01</text>
+  </g>
+</svg>

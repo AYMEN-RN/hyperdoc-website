@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1125" viewBox="0 0 900 1125" role="img" aria-labelledby="title desc">
+  <title id="title">Aymen Riani — editorial portrait placeholder</title>
+  <desc id="desc">A stylised black, yellow and white vector portrait of a software engineering student wearing glasses and a black blazer.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141418"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#FFFFFF" fill-opacity="0.32"/>
+    </pattern>
+    <clipPath id="canvasClip">
+      <rect width="900" height="1000"/>
+    </clipPath>
+  </defs>
+
+  <rect width="900" height="1125" fill="url(#bg)"/>
+  <rect width="900" height="1000" fill="url(#grid)"/>
+
+  <g clip-path="url(#canvasClip)">
+    <!-- editorial geometry -->
+    <rect x="58" y="74" width="96" height="96" fill="none" stroke="#FFFFFF" stroke-width="3" transform="rotate(-10 106 122)"/>
+    <path d="M146 42v36M128 60h36" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+    <rect x="0" y="640" width="280" height="360" fill="url(#dots)"/>
+    <circle cx="108" cy="250" r="6" fill="#FACC15"/>
+    <circle cx="820" cy="640" r="44" fill="none" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="3"/>
+    <path d="M820 580v120M760 640h120" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3"/>
+
+    <!-- yellow sun disc -->
+    <circle cx="650" cy="300" r="246" fill="#FACC15"/>
+    <circle cx="650" cy="300" r="292" fill="none" stroke="#FACC15" stroke-opacity="0.32" stroke-width="2.5"/>
+    <circle cx="650" cy="300" r="338" fill="none" stroke="#FACC15" stroke-opacity="0.14" stroke-width="2"/>
+
+    <!-- shoulders / turtleneck base -->
+    <path d="M118 1010C130 880 236 800 396 774L504 774C664 800 770 880 782 1010Z" fill="#E4E4E7"/>
+
+    <!-- neck -->
+    <path d="M386 606V798C386 836 418 866 450 866C482 866 514 836 514 798V606Z" fill="#A1A1AA"/>
+    <path d="M386 606V742C418 772 482 772 514 742V606Z" fill="#A1A1AA"/>
+    <path d="M392 650C406 720 492 720 510 650V696C492 746 408 746 392 696Z" fill="#0A0A0C" fill-opacity="0.22"/>
+
+    <!-- ears -->
+    <ellipse cx="312" cy="505" rx="25" ry="42" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4" transform="rotate(-6 312 505)"/>
+    <ellipse cx="614" cy="505" rx="25" ry="42" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4" transform="rotate(6 614 505)"/>
+
+    <!-- head -->
+    <path d="M312 438C312 318 386 244 466 244C558 244 616 318 614 438C612 552 552 676 462 684C374 676 314 566 312 438Z" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M552 316C604 370 616 468 592 556C574 622 528 666 472 683C540 650 576 580 582 492C586 420 574 356 552 316Z" fill="#A1A1AA" fill-opacity="0.7"/>
+    <path d="M340 496C334 560 352 616 382 650" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- hair -->
+    <path d="M298 456C280 362 312 250 404 218C472 194 550 210 592 264C622 304 632 368 618 434C604 390 576 352 534 334C492 316 438 320 394 342C358 360 334 398 326 448Z" fill="#0A0A0C"/>
+    <path d="M350 304C392 250 456 232 512 246" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="5" stroke-linecap="round"/>
+    <path d="M392 282C440 244 500 238 550 266" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M314 438C318 476 324 500 334 518L340 458Z" fill="#0A0A0C"/>
+
+    <!-- eyebrows -->
+    <path d="M362 431C384 414 414 412 440 426" fill="none" stroke="#0A0A0C" stroke-width="13" stroke-linecap="round"/>
+    <path d="M490 426C516 410 548 412 572 432" fill="none" stroke="#0A0A0C" stroke-width="13" stroke-linecap="round"/>
+
+    <!-- eyes -->
+    <ellipse cx="402" cy="481" rx="18" ry="11.5" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="3.5"/>
+    <circle cx="406" cy="481" r="6.8" fill="#0A0A0C"/>
+    <circle cx="408.6" cy="478.4" r="2.1" fill="#FFFFFF"/>
+    <ellipse cx="526" cy="481" rx="18" ry="11.5" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="3.5"/>
+    <circle cx="530" cy="481" r="6.8" fill="#0A0A0C"/>
+    <circle cx="532.6" cy="478.4" r="2.1" fill="#FFFFFF"/>
+
+    <!-- glasses: black underlay + yellow frame -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M346 470L312 458M582 470L618 458M446 468Q462 456 478 468" stroke="#0A0A0C" stroke-width="17"/>
+      <rect x="346" y="444" width="100" height="76" rx="22" fill="#0A0A0C" fill-opacity="0.07" stroke="#0A0A0C" stroke-width="17"/>
+      <rect x="478" y="444" width="104" height="76" rx="22" fill="#0A0A0C" fill-opacity="0.07" stroke="#0A0A0C" stroke-width="17"/>
+
+      <path d="M346 470L312 458M582 470L618 458M446 468Q462 456 478 468" stroke="#FACC15" stroke-width="9"/>
+      <rect x="346" y="444" width="100" height="76" rx="22" stroke="#FACC15" stroke-width="9"/>
+      <rect x="478" y="444" width="104" height="76" rx="22" stroke="#FACC15" stroke-width="9"/>
+      <path d="M368 500L390 464M498 500L520 464" stroke="#FFFFFF" stroke-width="5" stroke-opacity="0.6"/>
+    </g>
+
+    <!-- nose -->
+    <path d="M459 488C452 522 444 548 458 560C468 569 482 566 492 558" fill="none" stroke="#0A0A0C" stroke-opacity="0.5" stroke-width="5" stroke-linecap="round"/>
+    <path d="M448 560C454 566 462 568 470 566" fill="none" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- smile -->
+    <path d="M408 610C434 630 488 632 516 604" fill="none" stroke="#0A0A0C" stroke-width="8" stroke-linecap="round"/>
+    <path d="M436 637C458 647 482 645 498 634" fill="none" stroke="#A1A1AA" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M384 590C390 596 396 600 402 602M542 590C536 596 530 600 524 602" fill="none" stroke="#0A0A0C" stroke-opacity="0.25" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- turtleneck collar -->
+    <path d="M386 770C416 786 484 786 514 770L522 814C508 868 392 868 378 814Z" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="3.5" stroke-linejoin="round"/>
+    <g stroke="#A1A1AA" stroke-width="3" stroke-linecap="round">
+      <path d="M404 792V842M424 797V850M444 799V853M464 799V853M484 797V850M504 792V842"/>
+    </g>
+    <path d="M390 838C418 866 486 866 514 838" fill="none" stroke="#A1A1AA" stroke-width="3"/>
+
+    <!-- black blazer -->
+    <path d="M88 1010C102 882 210 802 360 772L450 930V1010Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M812 1010C798 882 690 802 540 772L450 930V1010Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M336 790L426 924" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="3" stroke-linecap="round"/>
+    <path d="M564 790L474 924" fill="none" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="3" stroke-linecap="round"/>
+    <path d="M450 930V1010" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="3"/>
+    <path d="M142 954H282" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3"/>
+    <path d="M618 954H758" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="3"/>
+    <circle cx="386" cy="888" r="7" fill="#FACC15"/>
+    <circle cx="383.5" cy="885.5" r="2.2" fill="#FFFFFF"/>
+    <path d="M164 888H206" stroke="#FACC15" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- cover strip -->
+  <rect x="0" y="1000" width="900" height="125" fill="#0A0A0C"/>
+  <rect x="0" y="1000" width="900" height="5" fill="#FACC15"/>
+  <text x="52" y="1066" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="800" letter-spacing="2.5">AYMEN RIANI</text>
+  <text x="54" y="1096" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="600" letter-spacing="3">SOFTWARE ENGINEERING  /  PFE 2027</text>
+  <rect x="760" y="1024" width="78" height="78" fill="#FACC15"/>
+  <text x="799" y="1077" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="900" letter-spacing="-1.5">AR</text>
+</svg>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aymen Riani's Hyperdoc — a nine-card professional portfolio for Digitalised Professional Communication Skills at ENSETM. CV, cover letter, GEIW experience, networking tips, video resume and pitching.">
+  <meta name="author" content="Aymen Riani">
+  <meta name="theme-color" content="#0A0A0C">
+  <meta property="og:title" content="Aymen Riani — Hyperdoc | ENSETM">
+  <meta property="og:description" content="Nine doors. One profile. Explore my CV, cover letter, GEIW experience, networking playbook, video resume and pitch — all in one place.">
+  <meta property="og:type" content="website">
+  <title>Aymen Riani — Hyperdoc | ENSETM</title>
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Aymen Riani — back to top">
+        <span class="brand__mark" data-bind="initials">AR</span>
+        <span class="brand__text">
+          <span class="brand__name" data-bind="name">Aymen Riani</span>
+          <span class="brand__sub" data-bind="brandSub">Engineering Student • ENSETM</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Primary navigation">
+        <a class="nav__link" href="#about" data-nav-link>
+          <span class="nav__num" aria-hidden="true">01</span>About
+        </a>
+        <a class="nav__link" href="#intro-video" data-nav-link>
+          <span class="nav__num" aria-hidden="true">02</span>Intro Video
+        </a>
+        <a class="nav__link" href="#hyperdoc" data-nav-link>
+          <span class="nav__num" aria-hidden="true">03</span>Hyperdoc Hub
+        </a>
+        <p class="nav__note">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Open to PFE opportunities · Feb 2027</span>
+        </p>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================
+         HERO / ABOUT
+    ============================================================= -->
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="hero__grid"></span>
+        <span class="hero__glow"></span>
+        <span class="hero__word">HYPERDOC</span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__visual">
+          <div class="portrait">
+            <span class="portrait__badge" id="portraitBadge">PFE 2027</span>
+            <div class="portrait__frame">
+              <img id="profileImage"
+                   src="assets/images/profile.jpeg"
+                   alt="Stylised editorial portrait of Aymen Riani"
+                   width="900" height="1125" fetchpriority="high" decoding="async">
+            </div>
+            <span class="portrait__spark" aria-hidden="true">
+              <svg viewBox="0 0 60 60" fill="none" focusable="false">
+                <path d="M30 2v56M2 30h56M10.2 10.2l39.6 39.6M49.8 10.2 10.2 49.8" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </span>
+          </div>
+          <div class="status-pill" id="statusPill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="statusText">ENSETM • Open to Opportunities</span>
+          </div>
+        </div>
+
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow"><span class="eyebrow__line" aria-hidden="true"></span>Hello, I’m</p>
+          <h2 class="hero__title" id="hero-title">
+            <span id="heroFirstName">Aymen</span> 
+            <span class="hero__last" id="heroLastName">Riani</span></h2>
+          <p class="hero__role" id="heroRole">
+            Final-Year Software Engineering Student <span class="hero__role-sep"><br></span>
+            <span class="hero__role-focus">Backend Engineering · APIs · AI Integration</span>
+          </p>
+          <p class="hero__bio" id="heroBio">
+            I'm a final-year Software Engineering student at ENSET Mohammedia, interested in backend development, software architecture, and AI integration. I enjoy solving complex problems and building reliable, maintainable software solutions. I am currently seeking a February 2027 PFE internship to contribute, learn, and grow as an engineer.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#intro-video">
+              <span class="btn__play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg>
+              </span>
+              Watch intro video
+            </a>
+            <a class="btn btn--ghost" href="#hyperdoc">
+              Explore Hyperdoc
+              <span class="btn__arrow" aria-hidden="true">↘</span>
+            </a>
+          </div>
+
+          <dl class="hero__stats" id="heroStats">
+            <div class="stat">
+              <dt>1st</dt>
+              <dd>Prize · AI hackathon</dd>
+            </div>
+            <div class="stat">
+              <dt>02</dt>
+              <dd>Engineering internships</dd>
+            </div>            
+            <div class="stat">
+              <dt>1100+</dt>
+              <dd>Chess.com Rating</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TICKER
+    ============================================================= -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track" id="tickerTrack"></div>
+    </div>
+
+    <!-- ============================================================
+         FRONT-PAGE INTRO VIDEO
+    ============================================================= -->
+    <section class="section section--intro" id="intro-video" aria-labelledby="intro-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head__main">
+            <h2 class="section-title" id="intro-title"><span class="text-yellow">Hyperdoc</span> Overview</h2>
+          </div>
+        </div>
+
+        <div class="intro-stage" data-reveal>
+          <div class="video-shell">
+            <div class="video-frame" id="introVideoFrame">
+              <div class="video-player video-player--intro is-placeholder" role="img" aria-label="1-Minute Hyperdoc Overview — video placeholder">
+                <div class="video-player__center">
+                  <span class="vp-play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor"/></svg></span>
+                  <p class="vp-eyebrow">Video slot ready</p>
+                  <h3 class="vp-title">Your 60-second intro goes here.</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HYPERDOC HUB — 9 CARDS
+    ============================================================= -->
+    <section class="section section--hub" id="hyperdoc" aria-labelledby="hub-title">
+      <div class="hub-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head--hub" data-reveal>
+          <div class="section-head__main">
+            <p class="eyebrow">03 <span class="eyebrow__slash">/</span> The Hyperdoc</p>
+            <h2 class="section-title" id="hub-title">Nine doors <span class="text-yellow">One profile</span></h2>
+          </div>
+        </div>
+
+        <div class="hub-bar" data-reveal>
+          <span class="hub-bar__label"><i aria-hidden="true"></i> Hyperdoc index</span>
+          <span class="hub-bar__meta">09 entries · Click any card</span>
+        </div>
+
+        <div class="hub-grid" id="hubGrid">
+          <noscript>
+            <p class="noscript">JavaScript is needed to render the nine Hyperdoc cards. Enable JavaScript or open the files in <code>assets/docs/</code> directly.</p>
+          </noscript>
+        </div>
+
+        <div class="hub-foot" data-reveal>
+          <p><span class="text-yellow">Tip:</span> cards marked <strong>↗</strong> leave this page; cards marked <strong>☰</strong> or <strong>▶</strong> open right here.</p>
+          <a class="link-arrow" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================= -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-cta" data-reveal>
+          <p class="eyebrow">04 <span class="eyebrow__slash">/</span> Let’s Connect</p>
+          <h2 class="footer-title">Good work starts with a <span class="text-yellow">conversation.</span></h2>
+          <a class="footer-mail" id="footerEmail" href="mailto:aymenriani001@gmail.com">
+            <span>aymenriani001@gmail.com</span>
+            <span class="footer-mail__icon" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <aside class="footer-card" data-reveal aria-label="Current availability">
+          <p class="footer-card__label"><span class="status-dot" aria-hidden="true"></span> Currently</p>
+          <p class="footer-card__text">Seeking a <strong>February 2027 PFE internship</strong> in backend engineering or AI integration — open to ambitious teams and hard problems.</p>
+          <div class="footer-card__links">
+            <a class="social-link" id="footerGithub" href="https://github.com/AYMEN-RN" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 7.5v9M18 10.5c0 4-4 3.5-9 4.5"/></svg>
+              <span>GitHub</span>
+            </a>
+            <a class="social-link" id="footerLinkedin" href="https://www.linkedin.com/in/aymen-riani-950705282/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M7.5 10.5V17M7.5 7.4v.1M11.5 17v-3.8a2.4 2.4 0 0 1 4.8 0V17M11.5 10.5V17"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <div class="footer-mid">
+        <div class="footer-id">
+          <span class="brand__mark" data-bind="initials">AR</span>
+          <div>
+            <p class="footer-id__name" data-bind="name">Aymen Riani</p>
+            <p class="footer-id__sub" data-bind="footerId">Software Engineering Student · ENSETM</p>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#intro-video">Intro Video</a>
+          <a href="#hyperdoc">Hyperdoc Hub</a>
+          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Aymen Riani. Built from scratch with HTML, CSS &amp; vanilla JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       REUSABLE MODAL
+  ============================================================= -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-modal-close aria-hidden="true"></div>
+    <div class="modal__dialog" id="modalDialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <div class="modal__topbar">
+        <span class="modal__kicker" id="modalKicker">Hyperdoc</span>
+        <button class="modal__close" type="button" data-modal-close aria-label="Close dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" focusable="false">
+            <path d="m6 6 12 12M18 6 6 18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__scroll" id="modalScroll" tabindex="-1">
+        <div class="modal__content" id="modalContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript-banner">This interactive Hyperdoc works best with JavaScript enabled. All documents remain available in <code>assets/docs/</code>.</div>
+  </noscript>
+</body>
+</html>

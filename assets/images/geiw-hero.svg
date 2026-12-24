@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">GEIW Experience</title>
+  <desc id="desc">Editorial poster with the words GEIW Experience and a team turning an idea into a plan on a floating board.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141418"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.2" fill="#0A0A0C" fill-opacity="0.28"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="1200" height="675"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <g clip-path="url(#canvas)">
+    <!-- right-side colour field -->
+    <rect x="690" y="0" width="6" height="675" fill="#FACC15" fill-opacity="0.22"/>
+    <circle cx="972" cy="292" r="228" fill="#FACC15"/>
+    <circle cx="972" cy="292" r="272" fill="none" stroke="#FACC15" stroke-opacity="0.3" stroke-width="2.5"/>
+    <rect x="990" y="470" width="240" height="220" fill="url(#dots)"/>
+
+    <!-- decorative marks -->
+    <path d="M740 54h34M757 37v34" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="1138" cy="110" r="9" fill="#FACC15"/>
+    <path d="M680 612h44" stroke="#FACC15" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- team figures (behind board) -->
+    <!-- left figure -->
+    <path d="M716 675C716 584 754 540 806 540C858 540 896 584 896 675Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M766 675L780 566L804 592L790 675Z" fill="#FACC15"/>
+    <circle cx="806" cy="492" r="43" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M764 484C768 446 792 430 818 436C842 441 855 462 851 490C830 474 800 470 764 484Z" fill="#0A0A0C"/>
+    <!-- left arm pointing to board -->
+    <path d="M746 576L704 486L714 480L762 562Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+    <circle cx="706" cy="480" r="10" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="3.5"/>
+
+    <!-- middle figure -->
+    <path d="M894 675C894 596 930 550 982 550C1034 550 1070 596 1070 675Z" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M948 675L962 584L984 584L998 675Z" fill="#0A0A0C"/>
+    <circle cx="982" cy="498" r="44" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M938 490C942 446 970 430 1000 438C1024 444 1034 468 1028 494C1004 478 970 478 938 490Z" fill="#0A0A0C"/>
+    <path d="M934 464C946 430 978 418 1006 430C1022 438 1030 450 1034 462L1018 468C1010 448 980 440 954 452Z" fill="#FACC15" stroke="#0A0A0C" stroke-width="4"/>
+
+    <!-- right figure -->
+    <path d="M1040 675C1040 590 1078 544 1132 544C1186 544 1224 590 1224 675Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M1102 675L1114 574L1152 588L1166 675Z" fill="#E4E4E7"/>
+    <circle cx="1132" cy="490" r="43" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M1090 478C1098 442 1126 432 1152 442C1170 449 1178 466 1176 486C1154 470 1120 468 1090 478Z" fill="#0A0A0C"/>
+    <path d="M1165 566L1188 612" stroke="#FACC15" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- floating board -->
+    <g transform="rotate(-4 958 260)">
+      <rect x="754" y="136" width="404" height="252" fill="#FACC15" transform="translate(10 12)"/>
+      <rect x="754" y="136" width="404" height="252" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4.5"/>
+      <rect x="754" y="136" width="404" height="40" fill="#FACC15"/>
+      <circle cx="780" cy="156" r="6" fill="#0A0A0C"/>
+      <circle cx="800" cy="156" r="6" fill="#0A0A0C"/>
+      <circle cx="820" cy="156" r="6" fill="#0A0A0C"/>
+      <text x="1132" y="162" text-anchor="end" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="2.5">SPRINT BOARD</text>
+
+      <!-- flowchart -->
+      <circle cx="820" cy="238" r="24" fill="#FACC15"/>
+      <path d="M811 238l7 8 12-15" fill="none" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M844 238H904" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M898 230l10 8-10 8" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="908" y="210" width="98" height="56" fill="#141418" stroke="#FFFFFF" stroke-width="3.5"/>
+      <text x="957" y="235" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" letter-spacing="2">BUILD</text>
+      <text x="957" y="253" text-anchor="middle" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">THE CORE</text>
+      <path d="M1006 238H1060" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+      <path d="M1054 230l10 8-10 8" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="1064" y="210" width="68" height="56" fill="#FFFFFF"/>
+      <text x="1098" y="235" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" letter-spacing="2">PITCH</text>
+      <text x="1098" y="253" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">IT</text>
+
+      <!-- bottom chart bars -->
+      <path d="M784 340H1128" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2.5"/>
+      <rect x="800" y="304" width="26" height="36" fill="#FFFFFF"/>
+      <rect x="838" y="288" width="26" height="52" fill="#A1A1AA"/>
+      <rect x="876" y="312" width="26" height="28" fill="#FFFFFF"/>
+      <rect x="914" y="272" width="26" height="68" fill="#FACC15"/>
+      <rect x="952" y="296" width="26" height="44" fill="#FFFFFF"/>
+      <rect x="990" y="282" width="26" height="58" fill="#A1A1AA"/>
+      <path d="M786 330L880 286L952 296L1086 250" fill="none" stroke="#FACC15" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1070 246l18 3-5 18" fill="none" stroke="#FACC15" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- sticky notes -->
+      <rect x="1038" y="306" width="56" height="50" fill="#FFFFFF" transform="rotate(6 1066 331)"/>
+      <path d="M1050 322h32M1050 334h22" stroke="#0A0A0C" stroke-width="3.5" stroke-linecap="round" transform="rotate(6 1066 331)"/>
+
+      <!-- clip / tape -->
+      <rect x="930" y="124" width="76" height="24" fill="#E4E4E7" transform="rotate(-2 968 136)"/>
+    </g>
+
+    <!-- sparkles -->
+    <path d="M714 366l9 22 22 9-22 9-9 22-9-22-22-9 22-9Z" fill="#FFFFFF"/>
+    <path d="M1186 400l6 15 15 6-15 6-6 15-6-15-15-6 15-6Z" fill="#FACC15"/>
+  </g>
+
+  <!-- left editorial typography -->
+  <g>
+    <rect x="70" y="66" width="236" height="36" fill="#FACC15"/>
+    <text x="86" y="90" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" letter-spacing="2.6">FIELD NOTES / 2026</text>
+    <text x="70" y="160" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4">ENSETM · HYPERDOC / 04</text>
+
+    <text x="62" y="362" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="194" font-weight="900" letter-spacing="-8">GEIW</text>
+    <text x="70" y="450" fill="#FACC15" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="900" letter-spacing="4">EXPERIENCE</text>
+
+    <rect x="70" y="488" width="96" height="7" fill="#FACC15"/>
+    <text x="70" y="540" fill="#E4E4E7" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="3.2">BUILD  →  EXPLAIN  →  PITCH</text>
+    <text x="70" y="588" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="500">Five days. One team. A fresh lens on engineering.</text>
+
+    <path d="M70 632h500" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2"/>
+    <text x="70" y="658" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3">AYMEN RIANI · SOFTWARE ENGINEERING</text>
+  </g>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Show up where builders meet</title>
+  <desc id="desc">Illustration of three students wearing lanyards and talking at a community tech meetup.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#141418"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#FFFFFF" fill-opacity="0.24"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="800" height="600"/></clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <g clip-path="url(#canvas)">
+    <rect x="0" y="430" width="120" height="170" fill="url(#dots)"/>
+    <rect x="688" y="446" width="112" height="154" fill="url(#dots)"/>
+
+    <!-- community rings -->
+    <circle cx="112" cy="404" r="88" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+    <circle cx="688" cy="408" r="96" fill="none" stroke="#FACC15" stroke-opacity="0.28" stroke-width="3"/>
+    <circle cx="400" cy="372" r="150" fill="#FACC15"/>
+    <circle cx="400" cy="372" r="186" fill="none" stroke="#FACC15" stroke-opacity="0.3" stroke-width="2.5"/>
+
+    <!-- event banner -->
+    <rect x="68" y="86" width="676" height="164" fill="#0A0A0C"/>
+    <rect x="54" y="72" width="676" height="164" fill="#FACC15" stroke="#0A0A0C" stroke-width="5"/>
+    <text x="392" y="145" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="900" letter-spacing="-1">MEET. BUILD. SHARE.</text>
+    <rect x="258" y="170" width="276" height="36" fill="#0A0A0C"/>
+    <text x="396" y="194" text-anchor="middle" fill="#FACC15" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800" letter-spacing="2.2">COMMUNITY NIGHT · 18:30</text>
+    <path d="M82 224H152" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M632 224H702" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- left person -->
+    <path d="M42 600C42 496 82 442 158 442C234 442 276 496 276 600Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M136 452L158 532L180 452Z" fill="#FACC15"/>
+    <path d="M140 452L158 528L176 452" fill="none" stroke="#0A0A0C" stroke-width="4"/>
+    <rect x="144" y="520" width="28" height="36" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="3.5" transform="rotate(-4 158 538)"/>
+    <path d="M151 532H165M151 541H161" stroke="#0A0A0C" stroke-width="3" stroke-linecap="round" transform="rotate(-4 158 538)"/>
+
+    <circle cx="158" cy="380" r="49" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <circle cx="198" cy="320" r="23" fill="#0A0A0C"/>
+    <path d="M178 326C184 308 204 304 218 318" fill="none" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+    <path d="M109 374C112 322 148 300 186 310C216 318 230 346 222 378C194 350 152 348 109 374Z" fill="#0A0A0C"/>
+    <circle cx="144" cy="384" r="3.3" fill="#0A0A0C"/>
+    <circle cx="178" cy="384" r="3.3" fill="#0A0A0C"/>
+    <path d="M138 408Q160 424 184 406" fill="none" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- waving arm -->
+    <path d="M80 492L48 448L56 402" fill="none" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M80 492L48 448L56 402" fill="none" stroke="#0A0A0C" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="57" cy="394" r="13" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M42 378l-8-18M58 372v-20M72 378l9-17" stroke="#E4E4E7" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- centre person -->
+    <path d="M286 600C286 490 328 430 400 430C472 430 514 490 514 600Z" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M374 438L400 514L426 438Z" fill="#0A0A0C"/>
+    <path d="M380 440L400 518L420 440" fill="none" stroke="#FACC15" stroke-width="5"/>
+    <rect x="386" y="510" width="28" height="36" fill="#FACC15" stroke="#0A0A0C" stroke-width="3.5"/>
+    <path d="M393 522H407M393 531H403" stroke="#0A0A0C" stroke-width="3" stroke-linecap="round"/>
+
+    <circle cx="400" cy="356" r="52" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M348 352C350 296 390 274 430 286C462 294 476 324 466 358C436 328 392 326 348 352Z" fill="#0A0A0C"/>
+    <g fill="none" stroke="#FACC15" stroke-width="5" stroke-linecap="round">
+      <rect x="368" y="348" width="32" height="25" rx="6"/>
+      <rect x="410" y="348" width="32" height="25" rx="6"/>
+      <path d="M400 360H410"/>
+    </g>
+    <circle cx="384" cy="360" r="3.5" fill="#0A0A0C"/>
+    <circle cx="425" cy="360" r="3.5" fill="#0A0A0C"/>
+    <path d="M378 386Q400 404 424 384" fill="none" stroke="#0A0A0C" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- right person -->
+    <path d="M522 600C522 498 560 444 632 444C704 444 748 498 748 600Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M610 452L632 532L654 452Z" fill="#FFFFFF"/>
+    <path d="M614 452L632 528L650 452" fill="none" stroke="#FACC15" stroke-width="4.5"/>
+    <rect x="618" y="520" width="28" height="36" fill="#FACC15" stroke="#0A0A0C" stroke-width="3.5" transform="rotate(4 632 538)"/>
+    <path d="M625 532H639M625 541H636" stroke="#0A0A0C" stroke-width="3" stroke-linecap="round" transform="rotate(4 632 538)"/>
+
+    <circle cx="632" cy="382" r="48" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M584 380C588 326 626 304 664 318C690 326 700 354 690 384C664 356 624 354 584 380Z" fill="#0A0A0C"/>
+    <path d="M680 338L704 334L694 360Z" fill="#0A0A0C"/>
+    <circle cx="618" cy="386" r="3.3" fill="#0A0A0C"/>
+    <circle cx="650" cy="386" r="3.3" fill="#0A0A0C"/>
+    <path d="M612 408Q632 424 656 406" fill="none" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- right arm holding a cup -->
+    <path d="M704 490L724 520" fill="none" stroke="#FFFFFF" stroke-width="32" stroke-linecap="round"/>
+    <path d="M704 490L724 520" fill="none" stroke="#0A0A0C" stroke-width="24" stroke-linecap="round"/>
+    <g transform="rotate(10 724 540)">
+      <rect x="704" y="512" width="40" height="50" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="4"/>
+      <rect x="704" y="512" width="40" height="14" fill="#FACC15" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M744 526C760 524 760 544 744 542" fill="none" stroke="#0A0A0C" stroke-width="4.5"/>
+      <path d="M716 508C712 500 720 496 716 488M730 508C726 500 734 496 730 488" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <circle cx="722" cy="512" r="12" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+
+    <!-- sparkles -->
+    <path d="M292 294l6 15 15 6-15 6-6 15-6-15-15-6 15-6Z" fill="#FFFFFF"/>
+    <path d="M510 278l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z" fill="#FACC15"/>
+
+    <!-- labels -->
+    <rect x="24" y="22" width="160" height="34" fill="#FACC15"/>
+    <text x="40" y="45" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4">02 / SHOW UP</text>
+    <rect x="748" y="552" width="34" height="34" fill="#FACC15"/>
+    <text x="765" y="575" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="900">02</text>
+  </g>
+</svg>

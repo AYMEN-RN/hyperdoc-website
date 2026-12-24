@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">The 48-hour follow-up</title>
+  <desc id="desc">Illustration of a friendly follow-up message on a phone beside a bold 48 hour timer.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141418"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#FFFFFF" fill-opacity="0.24"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="800" height="600"/></clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <g clip-path="url(#canvas)">
+    <rect x="630" y="470" width="170" height="130" fill="url(#dots)"/>
+    <rect x="0" y="440" width="140" height="160" fill="url(#dots)"/>
+
+    <!-- yellow offset slab behind phone -->
+    <rect x="170" y="86" width="300" height="504" fill="#FACC15" transform="rotate(2 320 338)"/>
+    <circle cx="620" cy="250" r="150" fill="none" stroke="#FACC15" stroke-opacity="0.25" stroke-width="2.5"/>
+
+    <!-- phone -->
+    <rect x="150" y="68" width="300" height="504" rx="34" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="5"/>
+    <rect x="168" y="88" width="264" height="464" rx="20" fill="#141418" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+    <rect x="264" y="98" width="72" height="18" rx="9" fill="#0A0A0C"/>
+
+    <!-- chat header -->
+    <circle cx="192" cy="152" r="15" fill="#FACC15"/>
+    <text x="192" y="157" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="900">48</text>
+    <text x="216" y="148" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800">Follow-up</text>
+    <text x="216" y="164" fill="#FACC15" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">NOW · LINKEDIN DM</text>
+    <path d="M180 178H420" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+
+    <!-- chat bubbles -->
+    <rect x="182" y="194" width="202" height="58" rx="16" fill="#E4E4E7"/>
+    <text x="198" y="218" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800">Great to meet you</text>
+    <text x="198" y="237" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800">today, [Name]!</text>
+
+    <rect x="222" y="266" width="198" height="90" rx="16" fill="#FACC15"/>
+    <text x="238" y="290" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800">Thanks for the chat!</text>
+    <text x="238" y="310" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">Here’s the article</text>
+    <text x="238" y="328" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">I mentioned.</text>
+
+    <rect x="256" y="370" width="164" height="44" rx="16" fill="#FFFFFF"/>
+    <text x="270" y="397" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800">Coffee next week?</text>
+    <path d="M392 407l4 4 7-8" fill="none" stroke="#FACC15" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="182" y="428" width="118" height="36" rx="14" fill="#E4E4E7"/>
+    <text x="196" y="451" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="800">Anytime!</text>
+
+    <!-- input bar -->
+    <rect x="180" y="490" width="212" height="38" rx="19" fill="#0A0A0C" stroke="#A1A1AA" stroke-opacity="0.7" stroke-width="2"/>
+    <text x="196" y="514" fill="#A1A1AA" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">Write a message...</text>
+    <circle cx="410" cy="509" r="16" fill="#FACC15"/>
+    <path d="M402 510l16-7-6 15-3-6-7-2Z" fill="#0A0A0C"/>
+
+    <!-- 48h timer badge -->
+    <g>
+      <rect x="598" y="128" width="44" height="18" rx="6" fill="#0A0A0C"/>
+      <circle cx="620" cy="250" r="102" fill="#FACC15" stroke="#0A0A0C" stroke-width="5"/>
+      <circle cx="620" cy="250" r="124" fill="none" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="3" stroke-dasharray="4 12" stroke-linecap="round"/>
+      <g fill="#0A0A0C">
+        <rect x="616" y="158" width="8" height="18"/>
+        <rect x="616" y="324" width="8" height="18"/>
+        <rect x="528" y="246" width="18" height="8"/>
+        <rect x="694" y="246" width="18" height="8"/>
+      </g>
+      <text x="620" y="278" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="900" letter-spacing="-5">48h</text>
+      <text x="620" y="306" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4">FOLLOW UP</text>
+    </g>
+
+    <rect x="482" y="376" width="276" height="46" fill="#FFFFFF"/>
+    <text x="620" y="405" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="900" letter-spacing="1.8">SEND WITHIN 48 HOURS</text>
+    <text x="620" y="452" text-anchor="middle" fill="#E4E4E7" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">Specific beats perfect.</text>
+    <path d="M520 470H720" stroke="#FACC15" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- paper plane + trail -->
+    <path d="M498 92C552 64 612 76 660 108" fill="none" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="3.5" stroke-dasharray="5 10" stroke-linecap="round"/>
+    <g transform="rotate(-8 722 86)">
+      <path d="M690 86L752 64L728 122L716 96Z" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M752 64L716 96L712 118" fill="none" stroke="#0A0A0C" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+
+    <!-- sparkles -->
+    <path d="M486 206l6 15 15 6-15 6-6 15-6-15-15-6 15-6Z" fill="#FACC15"/>
+    <path d="M520 518l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z" fill="#FFFFFF"/>
+
+    <!-- labels -->
+    <rect x="24" y="22" width="182" height="34" fill="#FACC15"/>
+    <text x="40" y="45" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4">03 / FOLLOW UP</text>
+    <rect x="748" y="552" width="34" height="34" fill="#FACC15"/>
+    <text x="765" y="575" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="900">03</text>
+  </g>
+</svg>

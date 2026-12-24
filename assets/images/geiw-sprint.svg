@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Sprint room</title>
+  <desc id="desc">Illustration of three teammates building together around a round table with laptops, notes and coffee.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141418"/>
+      <stop offset="1" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2" fill="#FFFFFF" fill-opacity="0.28"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="800" height="600"/></clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <g clip-path="url(#canvas)">
+    <!-- halftone corners -->
+    <rect x="0" y="420" width="150" height="180" fill="url(#dots)"/>
+    <rect x="660" y="420" width="140" height="180" fill="url(#dots)"/>
+
+    <!-- yellow table halo -->
+    <circle cx="400" cy="344" r="232" fill="#FACC15"/>
+    <circle cx="400" cy="344" r="268" fill="none" stroke="#FACC15" stroke-opacity="0.28" stroke-width="2.5"/>
+
+    <!-- top teammate -->
+    <path d="M302 286C304 214 340 166 400 166C460 166 496 214 498 286Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <path d="M382 176L400 238L418 176Z" fill="#E4E4E7"/>
+    <circle cx="400" cy="112" r="47" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M354 106C358 62 388 44 420 52C448 58 462 82 456 108C430 88 390 86 354 106Z" fill="#0A0A0C"/>
+    <g fill="none" stroke="#FACC15" stroke-width="5" stroke-linecap="round">
+      <rect x="368" y="100" width="28" height="22" rx="6"/>
+      <rect x="404" y="100" width="28" height="22" rx="6"/>
+      <path d="M396 109H404"/>
+    </g>
+    <circle cx="382" cy="111" r="3.2" fill="#0A0A0C"/>
+    <circle cx="418" cy="111" r="3.2" fill="#0A0A0C"/>
+    <path d="M387 136Q400 146 413 136" fill="none" stroke="#0A0A0C" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- left teammate -->
+    <path d="M24 486C24 392 62 334 132 334C202 334 232 392 232 464L218 512H36Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <circle cx="122" cy="280" r="45" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M78 274C82 232 112 216 142 224C166 230 176 252 170 276C146 258 110 256 78 274Z" fill="#0A0A0C"/>
+    <circle cx="106" cy="278" r="3" fill="#0A0A0C"/>
+    <circle cx="135" cy="278" r="3" fill="#0A0A0C"/>
+    <path d="M108 300Q121 310 135 299" fill="none" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- right teammate -->
+    <path d="M576 486C576 394 606 338 670 338C736 338 774 392 774 486L758 512H590Z" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="4"/>
+    <circle cx="680" cy="282" r="45" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <path d="M636 278C642 234 676 218 706 230C726 238 730 260 722 282C698 262 668 260 636 278Z" fill="#0A0A0C"/>
+    <circle cx="664" cy="282" r="3" fill="#0A0A0C"/>
+    <circle cx="694" cy="282" r="3" fill="#0A0A0C"/>
+    <path d="M664 303Q680 314 696 302" fill="none" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M611 360L630 392" stroke="#FACC15" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- table -->
+    <ellipse cx="400" cy="356" rx="218" ry="134" fill="#0A0A0C" stroke="#FFFFFF" stroke-width="5"/>
+    <ellipse cx="400" cy="356" rx="196" ry="114" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+
+    <!-- arms on the table -->
+    <path d="M188 364C224 350 252 350 278 356" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+    <path d="M188 364C224 350 252 350 278 356" fill="none" stroke="#0A0A0C" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="284" cy="357" r="14" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+
+    <path d="M612 366C582 362 562 364 544 364" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round"/>
+    <path d="M612 366C582 362 562 364 544 364" fill="none" stroke="#0A0A0C" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="538" cy="364" r="14" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+
+    <path d="M338 270C326 292 315 310 307 326" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+    <path d="M338 270C326 292 315 310 307 326" fill="none" stroke="#0A0A0C" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="304" cy="332" r="12" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+
+    <path d="M462 270C476 292 490 310 500 328" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+    <path d="M462 270C476 292 490 310 500 328" fill="none" stroke="#0A0A0C" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="503" cy="334" r="12" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+
+    <!-- laptop left -->
+    <g transform="rotate(-7 276 336)">
+      <rect x="206" y="286" width="142" height="94" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4.5"/>
+      <rect x="218" y="298" width="118" height="66" fill="#141418"/>
+      <path d="M232 314h40M232 328h64M232 342h32" stroke="#FACC15" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="308" cy="346" r="5" fill="#FFFFFF"/>
+      <rect x="194" y="380" width="166" height="15" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M232 388H322" stroke="#0A0A0C" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- laptop right -->
+    <g transform="rotate(8 500 340)">
+      <rect x="432" y="288" width="138" height="94" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4.5"/>
+      <rect x="444" y="300" width="114" height="66" fill="#141418"/>
+      <rect x="458" y="316" width="26" height="36" fill="#FACC15"/>
+      <rect x="492" y="330" width="26" height="22" fill="#FFFFFF"/>
+      <rect x="526" y="310" width="20" height="42" fill="#A1A1AA"/>
+      <rect x="420" y="382" width="162" height="15" fill="#A1A1AA" stroke="#0A0A0C" stroke-width="4"/>
+    </g>
+
+    <!-- notebook -->
+    <g transform="rotate(-4 400 410)">
+      <rect x="360" y="390" width="86" height="56" fill="#FACC15" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M376 408H430M376 422H414" stroke="#0A0A0C" stroke-width="4" stroke-linecap="round"/>
+      <path d="M368 390V446" stroke="#0A0A0C" stroke-width="5" stroke-dasharray="5 5"/>
+    </g>
+
+    <!-- coffee cups -->
+    <circle cx="232" cy="408" r="18" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="4"/>
+    <circle cx="232" cy="408" r="9" fill="#0A0A0C"/>
+    <path d="M248 402C258 402 258 414 248 414" fill="none" stroke="#0A0A0C" stroke-width="4"/>
+
+    <circle cx="570" cy="403" r="17" fill="#E4E4E7" stroke="#0A0A0C" stroke-width="4"/>
+    <circle cx="570" cy="403" r="8.5" fill="#0A0A0C"/>
+    <path d="M555 398C546 398 546 408 555 408" fill="none" stroke="#0A0A0C" stroke-width="4"/>
+
+    <!-- phone + pen + sticky notes -->
+    <rect x="454" y="418" width="40" height="24" rx="5" fill="#141418" stroke="#FFFFFF" stroke-width="3" transform="rotate(9 474 430)"/>
+    <path d="M286 430L328 438" stroke="#FACC15" stroke-width="6" stroke-linecap="round"/>
+    <rect x="332" y="330" width="34" height="30" fill="#FFFFFF" transform="rotate(-6 349 345)"/>
+    <rect x="442" y="410" width="0" height="0" fill="none"/>
+
+    <!-- little sticky stack near left -->
+    <rect x="324" y="380" width="26" height="24" fill="#FFFFFF" transform="rotate(8 337 392)"/>
+    <rect x="318" y="376" width="26" height="24" fill="#E4E4E7" transform="rotate(4 331 388)"/>
+
+    <!-- speech bubbles -->
+    <g>
+      <rect x="50" y="82" width="134" height="58" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M86 140L76 160L108 140Z" fill="#FFFFFF" stroke="#0A0A0C" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="79" y="137" width="34" height="7" fill="#FFFFFF"/>
+      <text x="117" y="121" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="900">&lt;/&gt;</text>
+    </g>
+    <g>
+      <rect x="602" y="76" width="154" height="60" fill="#FACC15" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M704 136L718 158L680 136Z" fill="#FACC15" stroke="#0A0A0C" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="686" y="133" width="30" height="7" fill="#FACC15"/>
+      <text x="679" y="114" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="900" letter-spacing="1.2">WHAT IF...?</text>
+    </g>
+
+    <!-- sparkles -->
+    <path d="M690 248l6 15 15 6-15 6-6 15-6-15-15-6 15-6Z" fill="#FFFFFF"/>
+    <path d="M50 480l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z" fill="#FACC15"/>
+
+    <!-- labels -->
+    <rect x="24" y="22" width="208" height="34" fill="#FACC15"/>
+    <text x="40" y="45" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="2.4">02 / SPRINT ROOM</text>
+    <rect x="748" y="552" width="34" height="34" fill="#FACC15"/>
+    <text x="765" y="575" text-anchor="middle" fill="#0A0A0C" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="900">02</text>
+  </g>
+</svg>
