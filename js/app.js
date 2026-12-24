@@ -409,6 +409,63 @@
         return `<ul class="article__list">${items}</ul>`;
       }
 
+      case 'callout':
+        return `
+          <aside class="geiw-callout" aria-label="${escapeHtml(block.title || 'Callout')}">
+            <span class="geiw-callout__label">${escapeHtml(block.label || 'Callout')}</span>
+            <h4 class="geiw-callout__title">${escapeHtml(block.title || '')}</h4>
+            <p class="geiw-callout__text">${block.html || escapeHtml(block.text || '')}</p>
+          </aside>`;
+
+      case 'video': {
+        const source = block.src || '';
+        const caption = block.caption
+          ? `<figcaption><span class="figcaption__bar" aria-hidden="true"></span><span>${escapeHtml(block.caption)}</span></figcaption>`
+          : '';
+        return `
+          <figure class="geiw-video">
+            <div class="geiw-video__frame">
+              <video class="geiw-video__player" controls playsinline preload="metadata" hidden src="${escapeHtml(source)}">
+                Your browser does not support embedded video.
+              </video>
+              <div class="geiw-video__placeholder" role="img" aria-label="Video placeholder — Add ${escapeHtml(source)}">
+                <span class="geiw-video__play" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M8.2 5.2v13.6L19 12 8.2 5.2Z" fill="currentColor"/></svg>
+                </span>
+                <p class="geiw-video__eyebrow">Video slot ready</p>
+                <p class="geiw-video__title">Video Placeholder — Add <code>${escapeHtml(source)}</code></p>
+              </div>
+            </div>
+            ${caption}
+          </figure>`;
+      }
+
+      case 'rules': {
+        const items = (block.items || []).map((item, index) => `
+          <li class="network-rule">
+            <span class="network-rule__num" aria-hidden="true">${pad2(index + 1)}</span>
+            <div class="network-rule__body">
+              <h4>${escapeHtml(item.title || '')}</h4>
+              <p>${escapeHtml(item.text || '')}</p>
+            </div>
+          </li>`).join('');
+        return `<ol class="network-rules">${items}</ol>`;
+      }
+
+      case 'cta': {
+        const actions = (block.actions || []).map((action) => {
+          const external = action.external ? ' target="_blank" rel="noopener noreferrer"' : '';
+          const primary = action.primary ? ' network-cta__btn--primary' : '';
+          return `<a class="network-cta__btn${primary}" href="${escapeHtml(action.href || '#')}"${external}>${escapeHtml(action.label || '')}</a>`;
+        }).join('');
+        return `
+          <aside class="network-cta" aria-label="${escapeHtml(block.title || "Let's Connect")}">
+            <h3 class="network-cta__title">${escapeHtml(block.title || "Let's Connect")}</h3>
+            <p class="network-cta__text">${escapeHtml(block.text || '')}</p>
+            <div class="network-cta__actions">${actions}</div>
+          </aside>`;
+      }
+
       case 'takeaways': {
         const items = (block.items || []).map((item) => `
           <li>
@@ -489,14 +546,24 @@
           </figure>`;
 
       case 'gallery': {
-        const items = (block.items || []).map((item, index) => `
+        const items = (block.items || []).map((item, index) => {
+          const hasPlaceholder = Boolean(item.placeholder);
+          const onerror = hasPlaceholder ? ` onerror="this.parentElement.classList.add('is-fallback')"` : '';
+          const placeholder = hasPlaceholder ? `
+              <div class="gallery__placeholder" aria-hidden="true">
+                <img src="${escapeHtml(item.placeholder)}" alt="" width="800" height="600" loading="lazy" decoding="async">
+                <span class="gallery__placeholder-path">${escapeHtml(item.filename || item.src)}</span>
+              </div>` : '';
+          return `
           <figure class="gallery__item">
             <div class="gallery__img">
-              <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.alt || '')}" width="800" height="600" loading="lazy" decoding="async">
+              <img class="gallery__photo" src="${escapeHtml(item.src)}" alt="${escapeHtml(item.alt || '')}" width="800" height="600" loading="lazy" decoding="async"${onerror}>
+              ${placeholder}
               <span class="gallery__index" aria-hidden="true">${pad2(index + 1)}</span>
             </div>
             <figcaption><span class="gallery__caption-bar" aria-hidden="true"></span><span>${escapeHtml(item.caption || '')}</span></figcaption>
-          </figure>`).join('');
+          </figure>`;
+        }).join('');
         return `
           <section class="gallery" aria-label="${escapeHtml(block.title || 'Photo gallery')}">
             <div class="gallery__head">
@@ -515,6 +582,14 @@
   function renderArticle(article) {
     const hero = article.hero || {};
     const blocks = (article.blocks || []).map(renderArticleBlock).join('');
+    const stats = Array.isArray(article.stats) && article.stats.length ? `
+          <ul class="geiw-stats" aria-label="Competition highlights">
+            ${article.stats.map((stat) => `
+              <li class="geiw-stat">
+                <span class="geiw-stat__value">${escapeHtml(stat.value || '')}</span>
+                <span class="geiw-stat__label">${escapeHtml(stat.label || '')}</span>
+              </li>`).join('')}
+          </ul>` : '';
 
     return `
       <article class="article">
@@ -526,7 +601,7 @@
             <span class="meta-item">${escapeHtml(article.date || '')}</span>
           </div>
           <h2 class="article__title" id="modal-title">${escapeHtml(article.title || '')}</h2>
-          <p class="article__deck">${escapeHtml(article.deck || '')}</p>
+          <p class="article__deck">${escapeHtml(article.deck || '')}</p>${stats}
         </header>
 
         ${hero.src ? `
@@ -705,6 +780,35 @@
   }
 
   /**
+   * Shows the GEIW podium clip only when its file exists; otherwise keeps
+   * the styled dashed placeholder card visible (zero broken-media chrome).
+   */
+  function setupGeiwVideo() {
+    if (!modalContent) return;
+
+    $$('.geiw-video__player', modalContent).forEach((video) => {
+      const frame = video.closest('.geiw-video__frame');
+      if (!frame) return;
+
+      const reveal = () => {
+        video.hidden = false;
+        frame.classList.add('is-ready');
+      };
+      const fallback = () => {
+        video.hidden = true;
+        frame.classList.remove('is-ready');
+      };
+
+      video.addEventListener('loadedmetadata', reveal);
+      video.addEventListener('loadeddata', reveal);
+      video.addEventListener('error', fallback);
+
+      if (video.error) fallback();
+      else if (video.readyState >= 1) reveal();
+    });
+  }
+
+  /**
    * Stops every video/audio source inside the modal BEFORE it is removed.
    * This is what guarantees no sound keeps playing after close.
    */
@@ -738,6 +842,7 @@
     if (modalKicker) modalKicker.textContent = modalData.kicker || 'Hyperdoc';
 
     modalContent.innerHTML = renderModalContent(modalData);
+    setupGeiwVideo();
     modal.hidden = false;
     if (modalScroll) modalScroll.scrollTop = 0;
 

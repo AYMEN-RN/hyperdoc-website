@@ -272,97 +272,153 @@ window.HYPERDOC_DATA = {
     geiw: {
       template: "article",
       kicker: "Hyperdoc / Case 04 — Article",
-      badge: "Experience",
-      title: "GEIW Experience",
-      deck: "Five days. One multidisciplinary team. A fresh lens on what it means to engineer beyond the code.",
+      badge: "GEIW 2026 • ENSET Mohammedia",
+      title: "48 Hours, 3 Competitions, 3 Podiums: My First GEIW Experience",
+      deck: "April 16, 2026 • Global Entrepreneurship & Innovation Week — Turning pressure, teamwork, and version control into three consecutive awards.",
       readTime: "6 min read",
-      date: "2026 · ENSETM",
+      date: "April 16, 2026",
       author: "Aymen Riani",
-      hero: {
-        src: "assets/images/geiw-hero.svg",
-        alt: "Editorial illustration for the GEIW Experience showing a team turning an idea into a pitch",
-        caption: "GEIW field notes — turning an idea into a working prototype, then into a story worth hearing."
-      },
+      stats: [
+        { value: "1st Prize", label: "AI & Smart Tech Hackathon" },
+        { value: "2nd Prize", label: "BEC E-Commerce Challenge" },
+        { value: "3rd Place", label: "N7 Arena Championship" }
+      ],
       blocks: [
         {
-          type: "lead",
-          html: "Some lessons refuse to fit inside a syllabus. GEIW packed them into a single week: how to listen before you build, how to turn a rough idea into a prototype, and how to explain your work so that someone outside your team actually cares."
+          type: "heading",
+          eyebrow: "01 · The Setup",
+          text: "Introduction"
+        },
+        {
+          type: "paragraph",
+          html: "On April 16, 2026, I took part in my very first GEIW (Global Entrepreneurship & Innovation Week) at ENSET Mohammedia. Over the span of 48 intense hours, I challenged myself across three very different arenas: industrial AI engineering, e-commerce innovation, and competitive e-sports. More than the trophies, it was a crash course in execution under tight deadlines, cross-functional teamwork, and staying calm when things break right before submission."
         },
         {
           type: "heading",
-          eyebrow: "Days 01 — 02",
-          text: "From blank page to shared direction"
+          eyebrow: "02 · Hackathon",
+          text: "1st Prize — Hackathon AI & Smart Tech (WeldTracker AI)"
         },
         {
           type: "paragraph",
-          html: "The first morning began with a deliberately vague brief and a room full of students from different engineering backgrounds. Our instinct was to jump straight to tools. Instead, we spent the first hour asking who had the problem, what they had tried before, and what a genuinely useful outcome would look like."
+          html: "Everything kicked off at 9:00 AM, when our team PipeNovax received a real industrial problem statement provided by S2A Industrie. Before writing a single line of code, we analyzed the specifications and organized our strengths:"
         },
         {
-          type: "paragraph",
-          html: "By lunchtime, our messy whiteboard had become a one-sentence problem statement. I took ownership of the technical direction: mapping data flows, sketching the API contract and keeping the architecture deliberately small. The constraint was not a lack of ambition — it was time. Every feature had to earn its place in a five-day sprint."
-        },
-        {
-          type: "heading",
-          eyebrow: "Days 03 — 04",
-          text: "Engineering is a team sport"
-        },
-        {
-          type: "paragraph",
-          html: "Once the build started, the real work became translation. A backend decision about validation rules had to make sense to the teammate designing the interface; a design change had to be checked against what the API could realistically return. Daily stand-ups kept us honest, but the informal conversations around the board did the heavy lifting."
-        },
-        {
-          type: "paragraph",
-          html: "That week sharpened a skill I now treat as seriously as any framework: explaining trade-offs in plain language. I learned to say <strong>“here is what this costs, here is what it buys us, and here is what I recommend”</strong> instead of hiding behind jargon."
-        },
-        {
-          type: "takeaways",
-          eyebrow: "What I’m taking forward",
-          title: "Key takeaways",
+          type: "list",
           items: [
-            "<strong>Clarity scales better than complexity.</strong> The simplest architecture the whole team understands is usually the one that ships.",
-            "<strong>A prototype is a conversation starter.</strong> It does not need every feature; it needs to make the value visible.",
-            "<strong>Communication is an engineering deliverable.</strong> If nobody understands the solution, the solution is not finished.",
-            "<strong>Ask for feedback early.</strong> The most useful critique arrived on day two, when there was still time to act on it."
+            "<strong>Lahoucine Hikki</strong> stepped up as team leader and contributed to domain analysis.",
+            "<strong>Sara Lemouden</strong> led research, communication, and business alignment.",
+            "<strong>Samir Oubaha</strong> handled the electrical and industrial domain aspects.",
+            "I took charge of the <strong>software and digital engineering</strong>—building the FastAPI backend, developing the React real-time monitoring dashboard, and integrating the Random Forest model for weld quality prediction and anomaly alerts."
           ]
         },
         {
+          type: "callout",
+          label: "Callout Box",
+          title: "The Last-Minute Crisis & Git Save",
+          html: "The hardest moment of the entire 48 hours happened minutes before the final deadline. We tried to push one last feature onto the dashboard, and a critical bug broke the UI—remaining stubbornly active even after we tried manually deleting the new code. With the clock ticking down, Git version control saved our demo: I cleanly rolled back to our last stable commit, verified the pipeline, and delivered a fully functional solution on time."
+        },
+        {
           type: "heading",
-          eyebrow: "Day 05",
-          text: "The demo is part of the build"
+          eyebrow: "03 · E-Commerce",
+          text: "2nd Prize — BEC Smart E-Commerce Marketing Challenge (BasArt)"
         },
         {
           type: "paragraph",
-          html: "On the final day, we had three minutes to present. We opened with the user’s pain, showed the working flow, named one result that proved the idea, and ended with a clear next step. The judges’ questions were sharp — and useful. They pushed us to separate what we had proven from what we still hoped."
+          html: "While the hackathon was underway, I also stepped out to compete in the BEC Smart E-Commerce Marketing Challenge alongside my teammate Mohamed Reda Elansari. Because we had prepared our concept and core presentation in advance, we were able to pivot smoothly during the event and add a working website prototype—with Reda building the prototype while I focused on the business strategy. Together, we co-pitched BasArt, an e-commerce platform designed to turn consumers into creators through deep product customization and AI-assisted design recommendations."
         },
         {
-          type: "quote",
-          text: "The strongest teams were not the ones with the most features. They were the ones that could explain why every feature mattered.",
-          cite: "A note I wrote after the final feedback session"
+          type: "heading",
+          eyebrow: "04 · E-Sports",
+          text: "3rd Place — N7 ARENA CHAMPIONSHIP (Valorant)"
+        },
+        {
+          type: "paragraph",
+          html: "Between technical builds and business pitches, our Team FTCH also competed in the N7 Arena Championship organized by the N7 Game Dev and N7 Sportif clubs. After a tight 13–9 loss in our opening match around 5:00 PM on Day 1, we bounced back with a win in Match 2 and advanced by forfeit in Match 3 on Day 2 to secure 3rd place—proving that strategy and clear communication matter just as much in game as in software engineering."
+        },
+        {
+          type: "heading",
+          eyebrow: "05 · Award Ceremony",
+          text: "The Unforgettable Podium Moment"
+        },
+        {
+          type: "paragraph",
+          html: "The proudest moment came during the award ceremony. Every time the host called out the winners for another competition, my name and team were called up to the podium—while my friends in the crowd cheered and chanted 'Allez Riani, Alleeez Riani!' Hearing that support after two days of zero sleep and intense pressure made every minute worth it."
+        },
+        {
+          type: "video",
+          src: "assets/videos/geiw-podium.mp4",
+          caption: "Award ceremony highlights — friends cheering as our teams stepped onto the podium."
+        },
+        {
+          type: "takeaways",
+          eyebrow: "06 · Key Takeaways",
+          title: "Key Takeaways",
+          items: [
+            "<strong>Ship stable, don't gamble late:</strong> Git discipline is non-negotiable under hackathon deadlines.",
+            "<strong>Clear role division wins sprints:</strong> Trusting teammates with electrical, domain, business, and research tracks allowed me to stay focused on delivering reliable code.",
+            "<strong>Idea to execution:</strong> Balancing three competitions taught me how to switch context rapidly without losing quality."
+          ]
         },
         {
           type: "gallery",
-          title: "Inside the week",
-          intro: "Four snapshots from the sprint — from the first sticky note to the final round of applause.",
+          title: "Photo Gallery — 48 Hours in Pictures",
+          intro: "Eight frames from the sprint — replace each placeholder with your own photo using the filename shown.",
           items: [
             {
-              src: "assets/images/geiw-workshop.svg",
-              alt: "Illustration of a team mapping ideas on a whiteboard covered in sticky notes",
-              caption: "Day 01 — mapping the problem before touching a single tool."
+              src: "assets/images/geiw/01-hackathon-kickoff.jpg",
+              placeholder: "assets/images/geiw/01-hackathon-kickoff.svg",
+              filename: "assets/images/geiw/01-hackathon-kickoff.jpg",
+              alt: "Team PipeNovax analyzing S2A Industrie's specifications at the hackathon kickoff",
+              caption: "Day 1 at 9:00 AM — Team PipeNovax analyzing S2A Industrie's specifications and planning the architecture."
             },
             {
-              src: "assets/images/geiw-sprint.svg",
-              alt: "Overhead illustration of three teammates building around a table with laptops",
-              caption: "Mid-week — heads-down building, quick reviews and far too much coffee."
+              src: "assets/images/geiw/02-basart-pitch.jpg",
+              placeholder: "assets/images/geiw/02-basart-pitch.svg",
+              filename: "assets/images/geiw/02-basart-pitch.jpg",
+              alt: "Co-pitching BasArt with Mohamed Reda Elansari during the BEC Smart E-Commerce Marketing Challenge",
+              caption: "Co-pitching BasArt with Mohamed Reda Elansari during the BEC Smart E-Commerce Marketing Challenge."
             },
             {
-              src: "assets/images/geiw-feedback.svg",
-              alt: "Illustration of a mentor giving feedback beside a looping improvement diagram",
-              caption: "Day 04 — one tough question from a mentor reshaped our demo story."
+              src: "assets/images/geiw/03-team-break.jpg",
+              placeholder: "assets/images/geiw/03-team-break.svg",
+              filename: "assets/images/geiw/03-team-break.jpg",
+              alt: "A quick refueling break between coding sprints, pitches, and matches",
+              caption: "Quick refueling break between coding sprints, pitches, and matches."
             },
             {
-              src: "assets/images/geiw-pitch.svg",
-              alt: "Illustration of a student presenting a final pitch on stage",
-              caption: "Day 05 — three minutes to make the work land with the room."
+              src: "assets/images/geiw/04-late-night-grind.jpg",
+              placeholder: "assets/images/geiw/04-late-night-grind.svg",
+              filename: "assets/images/geiw/04-late-night-grind.jpg",
+              alt: "Late-night work session finalizing the WeldTracker AI dashboard",
+              caption: "Late-night grind — pushing through exhaustion to finalize the WeldTracker AI dashboard."
+            },
+            {
+              src: "assets/images/geiw/05-podium-hackathon.jpg",
+              placeholder: "assets/images/geiw/05-podium-hackathon.svg",
+              filename: "assets/images/geiw/05-podium-hackathon.jpg",
+              alt: "1st Prize at the Hackathon AI & Smart Tech with Team PipeNovax and the jury",
+              caption: "1st Prize — Hackathon AI & Smart Tech with Team PipeNovax and the jury."
+            },
+            {
+              src: "assets/images/geiw/06-podium-basart.jpg",
+              placeholder: "assets/images/geiw/06-podium-basart.svg",
+              filename: "assets/images/geiw/06-podium-basart.jpg",
+              alt: "2nd Prize at the BEC Smart E-Commerce Marketing Challenge for BasArt",
+              caption: "2nd Prize — BEC Smart E-Commerce Marketing Challenge for BasArt."
+            },
+            {
+              src: "assets/images/geiw/07-podium-n7arena.jpg",
+              placeholder: "assets/images/geiw/07-podium-n7arena.svg",
+              filename: "assets/images/geiw/07-podium-n7arena.jpg",
+              alt: "3rd Place at the N7 Arena Championship (Valorant) with Team FTCH",
+              caption: "3rd Place — N7 Arena Championship (Valorant) with Team FTCH."
+            },
+            {
+              src: "assets/images/geiw/08-team-and-friends.jpg",
+              placeholder: "assets/images/geiw/08-team-and-friends.svg",
+              filename: "assets/images/geiw/08-team-and-friends.jpg",
+              alt: "Celebrating three podiums in 48 hours with teammates and friends at ENSET Mohammedia",
+              caption: "Celebrating three podiums in 48 hours with teammates and friends at ENSET Mohammedia."
             }
           ]
         }
@@ -373,186 +429,67 @@ window.HYPERDOC_DATA = {
     network: {
       template: "article",
       kicker: "Hyperdoc / Case 05 — Article",
-      badge: "Career Playbook",
-      title: "Network Tips That Actually Feel Human",
-      deck: "A practical field guide for students who want to build real professional relationships — without the awkward small talk.",
-      readTime: "7 min read",
-      date: "Career notes · 2026",
+      badge: "Career & Communication • Course Reflection",
+      title: "Networking as an Engineering Student: Lessons from Class & Real Events",
+      deck: "Digitalised Professional Communication Skills — a short reflection on building genuine connections long before you need them.",
+      readTime: "1 min read",
+      date: "Course Reflection · 2026",
       author: "Aymen Riani",
-      hero: {
-        src: "assets/images/network-hero.svg",
-        alt: "Editorial illustration of a constellation of connected people and ideas",
-        caption: "Relationships compound. A thoughtful message today can become an opportunity months from now."
-      },
       blocks: [
         {
-          type: "lead",
-          html: "Networking is not collecting contacts. It is building a small, trusted circle of people who know what you can do, what you care about and when to think of you. The good news? You do not need to be the loudest person in the room. You need to be curious, consistent and useful."
+          type: "heading",
+          eyebrow: "Introduction",
+          text: "Why Networking Isn't Just Asking for a Job"
+        },
+        {
+          type: "paragraph",
+          html: "Early in my engineering studies, I used to think networking meant sending cold messages asking for an internship. Through our Digitalised Professional Communication Skills course—and my experiences at ENSET Mohammedia—I realized that real networking is about building genuine connections long before you need an opportunity."
         },
         {
           type: "heading",
-          eyebrow: "Start close to home",
-          text: "Start where you already stand"
+          eyebrow: "Field Notes",
+          text: "4 Practical Rules I Apply"
         },
         {
-          type: "paragraph",
-          html: "The easiest relationships to build are the ones already within reach. Before you chase strangers on the internet, look around your campus, your clubs and your group chats."
-        },
-        {
-          type: "list",
-          items: [
-            "<strong>Classmates and project teammates</strong> are your first professional peers. In a few years, they will be inside the companies you want to join.",
-            "<strong>Professors and lab supervisors</strong> know who is hiring, who is research-active and who writes the recommendations that matter.",
-            "<strong>Alumni and club organisers</strong> are often one thoughtful question away from becoming a useful conversation.",
-            "<strong>Hackathons, meetups and workshops</strong> — go for the talks, stay for the people. Ask one specific question before you leave."
-          ]
-        },
-        {
-          type: "paragraph",
-          html: "After every meaningful conversation, I write a two-line note: what we talked about and one thing I could do to be helpful later. Memory is unreliable; a tiny log is not."
-        },
-        {
-          type: "feature",
-          eyebrow: "The Hidden Job Market",
-          title: "The best roles are often filled before they are posted.",
-          intro: "The hidden job market is not a secret list of jobs. It is the space where opportunities move through people — a teammate recommends a friend, a manager mentions a project at a meetup, an internship quietly turns into a hire. By the time a posting goes public, part of the shortlist may already be forming.",
-          points: [
-            {
-              label: "01",
-              title: "Be discoverable",
-              text: "Share what you are learning and building. A clear GitHub, an updated LinkedIn and one thoughtful post beat a silent profile."
-            },
-            {
-              label: "02",
-              title: "Be referable",
-              text: "Make it easy for someone to vouch for you. Be specific about the role you want, the problems you solve and the proof behind your claims."
-            },
-            {
-              label: "03",
-              title: "Be useful",
-              text: "Referrals follow trust. Help a classmate debug an issue, share a resource, introduce two people. Generosity compounds."
-            }
-          ],
-          note: "Your move: instead of asking “Do you have a job for me?”, try “I’m exploring backend roles for my February 2027 PFE — what would you look for in a candidate like me?”"
-        },
-        {
-          type: "heading",
-          eyebrow: "Make it easy to reply",
-          text: "Make every message easy to answer"
-        },
-        {
-          type: "paragraph",
-          html: "Busy people rarely ignore a short, specific message. They ignore vague ones. Before you hit send, ask yourself: <strong>could this person reply in two sentences?</strong> If yes, you have written a good message."
-        },
-        {
-          type: "highlights",
+          type: "rules",
           items: [
             {
-              icon: "target",
-              title: "Ask about the path, not just the job",
-              text: "“How did you move from ENSETM into backend engineering?” is easier to answer — and more useful — than “Can you refer me?”"
+              title: "Tap Into the Hidden Job Market",
+              text: "Many PFE internships and junior roles are filled through referrals, alumni, and direct conversations before they ever appear on job boards. Building visibility among peers, mentors, and industry partners puts you in the room early."
             },
             {
-              icon: "gift",
-              title: "Give before you ask",
-              text: "Share an article they would actually like, congratulate a launch, or make a useful introduction. Earn the right to ask."
+              title: "Turn Real Events Into Digital Bridges",
+              text: "Campus hackathons (like GEIW), company challenges, and student clubs (N7 Game Dev & N7 Sportif) are the easiest places to meet engineers and recruiters naturally. My rule: follow up on LinkedIn within 24–48 hours with a short, personalized note mentioning what you discussed."
             },
             {
-              icon: "clock",
-              title: "Follow up within 48 hours",
-              text: "Send a two-line thank-you with one detail from the conversation. It proves you listened and makes you easy to remember."
+              title: "Make Your LinkedIn Work While You Sleep",
+              text: "Following our class checklist—having a clear headline, showcasing concrete projects, and sharing real milestones honestly—gives people a reason to accept your connection and remember what you build."
             },
             {
-              icon: "notebook",
-              title: "Keep a lightweight relationship log",
-              text: "Name, context, last contact, next touchpoint. Five minutes a week keeps your network warm without feeling transactional."
+              title: "Give Value & Stay Curious",
+              text: "Instead of asking 'Do you have an internship?', ask thoughtful questions about a professional's work, share helpful resources, and show genuine interest in their technical challenges."
             }
           ]
         },
         {
-          type: "heading",
-          eyebrow: "The 48-hour rule",
-          text: "The follow-up almost nobody sends"
-        },
-        {
-          type: "paragraph",
-          html: "Most people leave a conversation inspired and then do nothing. The follow-up is where a nice chat becomes a relationship. Keep it short, personal and rooted in something specific."
-        },
-        {
-          type: "script",
-          eyebrow: "Steal this template",
-          title: "A four-line follow-up that sounds like you",
-          lines: [
-            "Hi [Name] — I’m Aymen, a final-year software engineering student at ENSETM.",
-            "I really enjoyed your point about [specific idea from the conversation]. It made me rethink how I’m approaching [my project / my PFE search].",
-            "I’m exploring backend and AI engineering internships for February 2027. If you ever have 15 minutes, I’d love to hear how you moved from engineering school into [their field].",
-            "Either way, thank you for the work you share — it’s already helped me think differently."
-          ],
-          footer: "Specific beats impressive. No attachments, no pressure, no essay. Send it within two days."
-        },
-        {
-          type: "heading",
-          eyebrow: "Online + offline",
-          text: "Show up, then share"
-        },
-        {
-          type: "paragraph",
-          html: "LinkedIn is not a filing cabinet for your CV. Treat it like a living portfolio: a clear headline, a human About section, and posts that show your thinking — a bug you solved, a talk you attended, a lesson from a project."
-        },
-        {
-          type: "paragraph",
-          html: "Then bring that same energy offline. Ask a thoughtful question at the end of a talk, stay for the coffee, and introduce yourself to the speaker. A five-minute conversation at a meetup can travel further than a hundred cold applications."
-        },
-        {
-          type: "takeaways",
-          eyebrow: "Pocket version",
-          title: "Five rules to remember",
-          items: [
-            "<strong>Quality over quantity.</strong> Five real relationships beat five hundred collected contacts.",
-            "<strong>Curiosity opens doors.</strong> Ask about their story before you pitch yours.",
-            "<strong>Be specific about what you want.</strong> Nobody can refer a blurry ambition.",
-            "<strong>Follow up like a professional.</strong> Within 48 hours, with a personal detail.",
-            "<strong>Give first, and keep giving.</strong> Trust is built long before you need a favour."
-          ]
-        },
-        {
-          type: "quote",
-          text: "Your network is not who you know. It is who knows what you are capable of — and trusts you enough to say so.",
-          cite: "Networking note to self"
-        },
-        {
-          type: "heading",
-          eyebrow: "Your first move",
-          text: "Send one message today"
-        },
-        {
-          type: "paragraph",
-          html: "Pick one person — a classmate, an alumnus, a speaker you admired. Send one specific, generous message. Then set a reminder for 48 hours later. That is the whole strategy: small, human, repeatable."
-        },
-        {
-          type: "gallery",
-          title: "The field guide in pictures",
-          intro: "Four everyday moments where professional relationships actually begin.",
-          items: [
+          type: "cta",
+          title: "Let's Connect",
+          text: "I am always open to exchanging ideas on software architecture, backend engineering, AI, or upcoming PFE 2027 opportunities—whether you are a recruiter, an engineer, or a fellow student.",
+          actions: [
             {
-              src: "assets/images/network-coffee.svg",
-              alt: "Illustration of two people having a warm coffee chat at a small table",
-              caption: "Coffee chats that go somewhere — trade questions, not business cards."
+              label: "LinkedIn ↗",
+              href: "https://www.linkedin.com/in/aymen-riani",
+              external: true
             },
             {
-              src: "assets/images/network-event.svg",
-              alt: "Illustration of students meeting and talking at a community tech event",
-              caption: "Show up where builders meet — arrive curious, leave with one new name."
+              label: "GitHub ↗",
+              href: "https://github.com/AYMEN-RN",
+              external: true
             },
             {
-              src: "assets/images/network-followup.svg",
-              alt: "Illustration of a follow-up message and a 48-hour reminder",
-              caption: "The 48-hour follow-up — short, specific and easy to answer."
-            },
-            {
-              src: "assets/images/network-share.svg",
-              alt: "Illustration of a student sharing project notes online from a laptop",
-              caption: "Share what you are learning — visibility turns quiet work into opportunity."
+              label: "Email Me ✉",
+              href: "mailto:aymenriani001@gmail.com",
+              primary: true
             }
           ]
         }
